@@ -1,0 +1,2345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bojing Chinese Body Care | Premium Massage & Wellness – Doha, Qatar</title>
+<meta name="description" content="Bojing Chinese Body Care – Authentic Chinese massage, cupping, ladies salon, spa & sauna in Doha, Qatar. Book your session today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --crimson: #8B1A1A;
+    --crimson-deep: #6B1010;
+    --crimson-light: #C0392B;
+    --gold: #C9A84C;
+    --gold-light: #E8C96A;
+    --gold-pale: #F5E6C0;
+    --ink: #1A1008;
+    --ink-soft: #2C1F0E;
+    --warm-dark: #110D06;
+    --warm-mid: #3D2B1A;
+    --warm-light: #6B4E35;
+    --cream: #FAF6EE;
+    --cream-dark: #F0E8D8;
+    --white: #FFFFFF;
+    --text-primary: #1A1008;
+    --text-secondary: #5C4A35;
+    --text-light: #9A8570;
+    --font-serif: 'Cormorant Garamond', serif;
+    --font-chinese: 'Noto Serif SC', serif;
+    --font-body: 'Inter', sans-serif;
+    --transition: cubic-bezier(0.4, 0, 0.2, 1);
+    --shadow-soft: 0 4px 30px rgba(26, 16, 8, 0.08);
+    --shadow-medium: 0 8px 50px rgba(26, 16, 8, 0.15);
+    --shadow-strong: 0 20px 80px rgba(26, 16, 8, 0.25);
+  }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: var(--font-body);
+    background-color: var(--cream);
+    color: var(--text-primary);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* PAGE SYSTEM */
+  .page { display: none; min-height: 100vh; }
+  .page.active { display: block; }
+
+  /* SCROLL ANIMATIONS */
+  .fade-up {
+    opacity: 0; transform: translateY(40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .fade-left {
+    opacity: 0; transform: translateX(-40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .fade-left.visible { opacity: 1; transform: translateX(0); }
+  .fade-right {
+    opacity: 0; transform: translateX(40px);
+    transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+  }
+  .fade-right.visible { opacity: 1; transform: translateX(0); }
+  .fade-in { opacity: 0; transition: opacity 1s var(--transition); }
+  .fade-in.visible { opacity: 1; }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+  .delay-5 { transition-delay: 0.5s; }
+  .delay-6 { transition-delay: 0.6s; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 1000; padding: 0 2rem;
+    transition: all 0.4s var(--transition);
+  }
+  nav.scrolled {
+    background: rgba(17, 13, 6, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.3);
+  }
+  nav.nav-dark {
+    background: rgba(17, 13, 6, 0.95);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+  }
+  .nav-inner {
+    max-width: 1400px; margin: 0 auto;
+    display: flex; align-items: center;
+    justify-content: space-between; height: 80px;
+  }
+  .nav-logo {
+    display: flex; flex-direction: column;
+    line-height: 1; text-decoration: none; cursor: pointer;
+  }
+  .nav-logo-cn {
+    font-family: var(--font-chinese);
+    font-size: 1.2rem; color: var(--gold); letter-spacing: 0.15em;
+  }
+  .nav-logo-en {
+    font-family: var(--font-serif);
+    font-size: 0.85rem; color: rgba(255,255,255,0.7);
+    letter-spacing: 0.2em; text-transform: uppercase; font-weight: 300;
+  }
+  .nav-links {
+    display: flex; align-items: center;
+    gap: 2.5rem; list-style: none;
+  }
+  .nav-links a {
+    font-family: var(--font-body);
+    font-size: 0.8rem; font-weight: 500;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(255,255,255,0.8); text-decoration: none;
+    transition: color 0.3s ease; position: relative; cursor: pointer;
+  }
+  .nav-links a::after {
+    content: ''; position: absolute;
+    bottom: -4px; left: 0; width: 0; height: 1px;
+    background: var(--gold); transition: width 0.3s ease;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+  .nav-links a.active-nav { color: var(--gold); }
+  .nav-links a.active-nav::after { width: 100%; }
+  .nav-cta {
+    background: linear-gradient(135deg, var(--crimson), var(--crimson-deep)) !important;
+    color: white !important; padding: 0.6rem 1.5rem;
+    border-radius: 2px; font-size: 0.75rem !important;
+    letter-spacing: 0.2em !important;
+    transition: all 0.3s ease !important;
+    border: 1px solid rgba(201, 168, 76, 0.3);
+  }
+  .nav-cta:hover {
+    background: linear-gradient(135deg, var(--crimson-light), var(--crimson)) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 20px rgba(139, 26, 26, 0.4);
+  }
+  .nav-cta::after { display: none !important; }
+
+  .hamburger {
+    display: none; flex-direction: column;
+    gap: 5px; cursor: pointer; padding: 4px;
+  }
+  .hamburger span {
+    display: block; width: 26px; height: 2px;
+    background: var(--gold); transition: all 0.3s ease;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-nav {
+    display: none; position: fixed;
+    top: 80px; left: 0; right: 0;
+    background: rgba(17, 13, 6, 0.98);
+    backdrop-filter: blur(20px); z-index: 999;
+    padding: 2rem; flex-direction: column; gap: 1.5rem;
+    border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+    transform: translateY(-100%); opacity: 0;
+    transition: all 0.4s var(--transition);
+  }
+  .mobile-nav.open { transform: translateY(0); opacity: 1; display: flex; }
+  .mobile-nav a {
+    font-family: var(--font-body); font-size: 0.9rem;
+    font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(255,255,255,0.8); text-decoration: none;
+    padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.08);
+    transition: color 0.3s; cursor: pointer;
+  }
+  .mobile-nav a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  #hero-section {
+    position: relative; min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; background: var(--warm-dark);
+  }
+  .hero-bg { position: absolute; inset: 0; z-index: 0; }
+  .hero-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse at 20% 50%, rgba(139,26,26,0.3) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(201,168,76,0.1) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(139,26,26,0.2) 0%, transparent 50%);
+    z-index: 1;
+  }
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 80px 80px; z-index: 1;
+  }
+  .orb {
+    position: absolute; border-radius: 50%;
+    filter: blur(80px); animation: float 8s ease-in-out infinite; z-index: 1;
+  }
+  .orb-1 {
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(139,26,26,0.25) 0%, transparent 70%);
+    top: -200px; left: -200px; animation-delay: 0s;
+  }
+  .orb-2 {
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+    bottom: -100px; right: -100px; animation-delay: -4s;
+  }
+  .orb-3 {
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(139,26,26,0.15) 0%, transparent 70%);
+    top: 50%; left: 60%; animation-delay: -2s;
+  }
+  @keyframes float {
+    0%,100% { transform: translate(0,0) scale(1); }
+    33% { transform: translate(30px,-30px) scale(1.05); }
+    66% { transform: translate(-20px,20px) scale(0.95); }
+  }
+  .hero-deco-left {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 120px; z-index: 2; opacity: 0.15;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='800' viewBox='0 0 120 800'%3E%3Crect x='10' y='0' width='2' height='800' fill='%23C9A84C'/%3E%3Crect x='20' y='0' width='1' height='800' fill='%23C9A84C'/%3E%3Crect x='50' y='50' width='60' height='60' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Crect x='55' y='55' width='50' height='50' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3Ccircle cx='80' cy='200' r='30' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Ccircle cx='80' cy='200' r='20' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3Crect x='50' y='350' width='60' height='60' fill='none' stroke='%23C9A84C' stroke-width='1' transform='rotate(45 80 380)'/%3E%3Ccircle cx='80' cy='550' r='30' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Ccircle cx='80' cy='550' r='15' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3C/svg%3E") no-repeat left center;
+  }
+  .hero-deco-right {
+    position: absolute; right: 0; top: 0; bottom: 0; width: 120px; z-index: 2; opacity: 0.15;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='800' viewBox='0 0 120 800'%3E%3Crect x='108' y='0' width='2' height='800' fill='%23C9A84C'/%3E%3Crect x='99' y='0' width='1' height='800' fill='%23C9A84C'/%3E%3Crect x='10' y='50' width='60' height='60' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Crect x='15' y='55' width='50' height='50' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3Ccircle cx='40' cy='200' r='30' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Ccircle cx='40' cy='200' r='20' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3Crect x='10' y='350' width='60' height='60' fill='none' stroke='%23C9A84C' stroke-width='1' transform='rotate(45 40 380)'/%3E%3Ccircle cx='40' cy='550' r='30' fill='none' stroke='%23C9A84C' stroke-width='1'/%3E%3Ccircle cx='40' cy='550' r='15' fill='none' stroke='%23C9A84C' stroke-width='0.5'/%3E%3C/svg%3E") no-repeat right center;
+  }
+  .hero-content {
+    position: relative; z-index: 10;
+    text-align: center; padding: 0 2rem; max-width: 900px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 0.5rem 1.5rem; border-radius: 50px;
+    margin-bottom: 2rem; animation: fadeInDown 1s ease 0.2s both;
+  }
+  .hero-badge span {
+    font-family: var(--font-body); font-size: 0.75rem;
+    letter-spacing: 0.25em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500;
+  }
+  .hero-badge-dot {
+    width: 6px; height: 6px; background: var(--gold);
+    border-radius: 50%; animation: pulse 2s ease infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+  .hero-cn-title {
+    font-family: var(--font-chinese);
+    font-size: clamp(3rem,8vw,6rem);
+    color: var(--gold); letter-spacing: 0.3em; line-height: 1;
+    margin-bottom: 0.5rem; animation: fadeInUp 1s ease 0.4s both;
+    text-shadow: 0 0 60px rgba(201,168,76,0.3);
+  }
+  .hero-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem,5vw,3.5rem); font-weight: 300;
+    color: white; letter-spacing: 0.1em; line-height: 1.2;
+    margin-bottom: 1.5rem; animation: fadeInUp 1s ease 0.5s both;
+  }
+  .hero-title em { color: var(--gold-light); font-style: italic; font-weight: 400; }
+  .hero-divider {
+    display: flex; align-items: center; justify-content: center;
+    gap: 1rem; margin: 1.5rem 0; animation: fadeInUp 1s ease 0.6s both;
+  }
+  .hero-divider-line { width: 80px; height: 1px; background: linear-gradient(90deg,transparent,var(--gold)); }
+  .hero-divider-line:last-child { background: linear-gradient(90deg,var(--gold),transparent); }
+  .hero-divider-symbol { font-family: var(--font-chinese); font-size: 1.2rem; color: var(--gold); letter-spacing: 0.3em; }
+  .hero-subtitle {
+    font-family: var(--font-body);
+    font-size: clamp(0.9rem,2vw,1.1rem);
+    color: rgba(255,255,255,0.6); letter-spacing: 0.05em;
+    max-width: 600px; margin: 0 auto 2.5rem; line-height: 1.8;
+    animation: fadeInUp 1s ease 0.7s both;
+  }
+  .hero-actions {
+    display: flex; align-items: center; justify-content: center;
+    gap: 1.5rem; flex-wrap: wrap; animation: fadeInUp 1s ease 0.8s both;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    background: linear-gradient(135deg,var(--crimson),var(--crimson-deep));
+    color: white; padding: 1rem 2.5rem;
+    font-family: var(--font-body); font-size: 0.8rem; font-weight: 600;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    border: 1px solid rgba(201,168,76,0.3);
+    transition: all 0.3s ease; position: relative; overflow: hidden;
+  }
+  .btn-primary::before {
+    content: ''; position: absolute;
+    top: 0; left: -100%; width: 100%; height: 100%;
+    background: linear-gradient(90deg,transparent,rgba(255,255,255,0.1),transparent);
+    transition: left 0.5s ease;
+  }
+  .btn-primary:hover::before { left: 100%; }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(139,26,26,0.5);
+    border-color: var(--gold);
+  }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    background: transparent; color: var(--gold);
+    padding: 1rem 2.5rem; font-family: var(--font-body);
+    font-size: 0.8rem; font-weight: 500;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    border: 1px solid rgba(201,168,76,0.4);
+    transition: all 0.3s ease;
+  }
+  .btn-secondary:hover {
+    background: rgba(201,168,76,0.1);
+    border-color: var(--gold); transform: translateY(-2px);
+  }
+  .hero-scroll {
+    position: absolute; bottom: 2rem; left: 50%;
+    transform: translateX(-50%); z-index: 10;
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    animation: fadeInUp 1s ease 1.2s both;
+  }
+  .hero-scroll span { font-size: 0.65rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.4); }
+  .scroll-mouse {
+    width: 24px; height: 38px;
+    border: 1px solid rgba(201,168,76,0.4);
+    border-radius: 12px; position: relative;
+    display: flex; justify-content: center; padding-top: 6px;
+  }
+  .scroll-wheel { width: 3px; height: 8px; background: var(--gold); border-radius: 2px; animation: scrollWheel 2s ease infinite; }
+  @keyframes scrollWheel {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(12px); }
+  }
+  @keyframes fadeInDown { from { opacity:0; transform:translateY(-20px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes fadeInUp   { from { opacity:0; transform:translateY( 20px); } to { opacity:1; transform:translateY(0); } }
+
+  /* SECTION GLOBALS */
+  section { position: relative; }
+  .section-label { display: inline-flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+  .section-label-line { width: 40px; height: 1px; background: var(--gold); }
+  .section-label span {
+    font-family: var(--font-body); font-size: 0.7rem; font-weight: 600;
+    letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold);
+  }
+  .section-title {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem,5vw,3.5rem);
+    font-weight: 400; line-height: 1.2; color: var(--text-primary);
+  }
+  .section-title em { font-style: italic; color: var(--crimson); }
+  .section-title.light { color: white; }
+  .section-title.light em { color: var(--gold-light); }
+
+  /* MARQUEE */
+  .marquee-strip {
+    background: var(--crimson-deep);
+    border-top: 1px solid rgba(201,168,76,0.2);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    padding: 0.8rem 0; overflow: hidden; position: relative; z-index: 5;
+  }
+  .marquee-track { display: flex; gap: 3rem; animation: marquee 20s linear infinite; white-space: nowrap; }
+  .marquee-item { display: flex; align-items: center; gap: 1rem; flex-shrink: 0; }
+  .marquee-item span {
+    font-family: var(--font-body); font-size: 0.75rem; font-weight: 500;
+    letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255,255,255,0.8);
+  }
+  .marquee-dot { width: 4px; height: 4px; background: var(--gold); border-radius: 50%; flex-shrink: 0; }
+  @keyframes marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+
+  /* ABOUT */
+  #about-section { padding: 8rem 2rem; background: var(--cream); overflow: hidden; }
+  .about-inner {
+    max-width: 1300px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 6rem; align-items: center;
+  }
+  .about-visual { position: relative; }
+  .about-image-frame { position: relative; width: 100%; aspect-ratio: 4/5; max-width: 480px; }
+  .about-image-bg {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg,var(--crimson-deep) 0%,var(--warm-dark) 100%);
+    border-radius: 4px; overflow: hidden;
+  }
+  .about-illustration { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+  .about-illustration svg { width: 80%; height: 80%; opacity: 0.6; }
+  .about-frame-border {
+    position: absolute; top: -12px; left: -12px; right: 12px; bottom: 12px;
+    border: 1px solid rgba(201,168,76,0.4); border-radius: 4px; pointer-events: none;
+  }
+  .about-frame-corner { position: absolute; width: 24px; height: 24px; border-color: var(--gold); border-style: solid; }
+  .about-frame-corner.tl { top: -14px; left: -14px; border-width: 2px 0 0 2px; }
+  .about-frame-corner.tr { top: -14px; right: 10px; border-width: 2px 2px 0 0; }
+  .about-frame-corner.bl { bottom: 10px; left: -14px; border-width: 0 0 2px 2px; }
+  .about-frame-corner.br { bottom: 10px; right: 10px; border-width: 0 2px 2px 0; }
+  .about-stat-card {
+    position: absolute; bottom: -2rem; right: -2rem;
+    background: white; border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px; padding: 1.5rem 2rem; box-shadow: var(--shadow-medium);
+  }
+  .about-stat-number { font-family: var(--font-serif); font-size: 2.5rem; font-weight: 600; color: var(--crimson); line-height: 1; }
+  .about-stat-label { font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-light); margin-top: 0.25rem; }
+  .about-cn-watermark {
+    position: absolute; top: 1.5rem; left: 1.5rem;
+    font-family: var(--font-chinese); font-size: 5rem;
+    color: rgba(201,168,76,0.15); line-height: 1; z-index: 2; pointer-events: none;
+  }
+  .about-text { padding-left: 1rem; }
+  .about-text .section-label { margin-bottom: 1.5rem; }
+  .about-text .section-title { margin-bottom: 1.5rem; }
+  .about-lead { font-family: var(--font-serif); font-size: 1.25rem; font-weight: 300; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.5rem; font-style: italic; }
+  .about-body { font-family: var(--font-body); font-size: 0.95rem; color: var(--text-secondary); line-height: 1.9; margin-bottom: 2.5rem; }
+  .about-pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2.5rem; }
+  .about-pillar {
+    display: flex; align-items: flex-start; gap: 0.75rem;
+    padding: 1rem; background: rgba(201,168,76,0.06);
+    border: 1px solid rgba(201,168,76,0.15); border-radius: 4px;
+  }
+  .about-pillar-icon {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg,var(--crimson),var(--crimson-deep));
+    border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .about-pillar-icon i { font-size: 0.8rem; color: var(--gold-light); }
+  .about-pillar-text h4 { font-family: var(--font-body); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-primary); margin-bottom: 0.2rem; }
+  .about-pillar-text p { font-family: var(--font-body); font-size: 0.75rem; color: var(--text-light); line-height: 1.5; }
+
+  /* SERVICES */
+  #services-section { padding: 8rem 2rem; background: var(--warm-dark); position: relative; overflow: hidden; }
+  .services-bg-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse at 30% 50%, rgba(139,26,26,0.2) 0%, transparent 50%),
+      radial-gradient(ellipse at 70% 50%, rgba(201,168,76,0.05) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .services-grid-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+    background-size: 60px 60px; pointer-events: none;
+  }
+  .services-inner { max-width: 1300px; margin: 0 auto; position: relative; z-index: 2; }
+  .services-header { text-align: center; margin-bottom: 5rem; }
+  .services-header .section-label { justify-content: center; }
+  .services-header .section-title { margin-bottom: 1rem; }
+  .services-header p { font-family: var(--font-body); font-size: 1rem; color: rgba(255,255,255,0.5); max-width: 500px; margin: 0 auto; }
+  .services-tabs { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 3rem; flex-wrap: wrap; }
+  .service-tab {
+    padding: 0.6rem 1.5rem; background: transparent;
+    border: 1px solid rgba(201,168,76,0.25); border-radius: 2px;
+    cursor: pointer; font-family: var(--font-body); font-size: 0.75rem;
+    font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase;
+    color: rgba(255,255,255,0.5); transition: all 0.3s ease;
+  }
+  .service-tab.active,.service-tab:hover { background: rgba(139,26,26,0.4); border-color: var(--crimson); color: var(--gold-light); }
+  .services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+  .service-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 4px; padding: 2.5rem 2rem;
+    position: relative; overflow: hidden;
+    transition: all 0.4s var(--transition);
+    cursor: default; display: none;
+  }
+  .service-card.active { display: block; }
+  .service-card::before {
+    content: ''; position: absolute;
+    top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg,var(--crimson),var(--gold));
+    opacity: 0; transition: opacity 0.3s ease;
+  }
+  .service-card:hover { background: rgba(255,255,255,0.06); border-color: rgba(201,168,76,0.3); transform: translateY(-4px); box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+  .service-card:hover::before { opacity: 1; }
+  .service-card-icon {
+    width: 56px; height: 56px;
+    background: linear-gradient(135deg,rgba(139,26,26,0.3),rgba(139,26,26,0.1));
+    border: 1px solid rgba(139,26,26,0.4);
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; margin-bottom: 1.5rem; transition: all 0.3s ease;
+  }
+  .service-card:hover .service-card-icon { background: linear-gradient(135deg,var(--crimson),var(--crimson-deep)); border-color: var(--gold); transform: scale(1.1); }
+  .service-card-icon i { font-size: 1.2rem; color: var(--gold-light); }
+  .service-card-cn { font-family: var(--font-chinese); font-size: 0.8rem; color: rgba(201,168,76,0.5); letter-spacing: 0.2em; margin-bottom: 0.5rem; }
+  .service-card-name { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 500; color: white; margin-bottom: 0.75rem; line-height: 1.3; }
+  .service-card-desc { font-family: var(--font-body); font-size: 0.85rem; color: rgba(255,255,255,0.5); line-height: 1.7; margin-bottom: 1.5rem; }
+  .service-card-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 1.5rem; border-top: 1px solid rgba(201,168,76,0.1); }
+  .service-card-tag {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 50px; padding: 0.3rem 0.75rem;
+    font-size: 0.7rem; font-weight: 500; letter-spacing: 0.1em; color: var(--gold);
+  }
+  .service-book-btn {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    font-family: var(--font-body); font-size: 0.75rem;
+    font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--crimson-light); text-decoration: none; transition: all 0.3s ease;
+  }
+  .service-book-btn:hover { color: var(--gold-light); gap: 0.6rem; }
+  .service-card.featured { background: linear-gradient(135deg,rgba(139,26,26,0.2),rgba(17,13,6,0.4)); border-color: rgba(201,168,76,0.25); }
+  .service-card.featured::before { opacity: 1; }
+  .service-card-badge {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    background: var(--gold); color: var(--ink);
+    font-size: 0.6rem; font-weight: 700;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    padding: 0.25rem 0.6rem; border-radius: 2px;
+  }
+
+  /* EXPERIENCE STRIP */
+  #experience-section { padding: 5rem 2rem; background: var(--cream-dark); position: relative; overflow: hidden; }
+  .experience-inner { max-width: 1300px; margin: 0 auto; }
+  .experience-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2rem; }
+  .experience-item { text-align: center; padding: 2.5rem 1.5rem; position: relative; }
+  .experience-item::after {
+    content: ''; position: absolute; right: 0; top: 20%; height: 60%; width: 1px;
+    background: linear-gradient(to bottom,transparent,rgba(201,168,76,0.3),transparent);
+  }
+  .experience-item:last-child::after { display: none; }
+  .experience-icon {
+    width: 64px; height: 64px; margin: 0 auto 1rem;
+    background: linear-gradient(135deg,var(--crimson),var(--crimson-deep));
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 8px 30px rgba(139,26,26,0.3);
+  }
+  .experience-icon i { font-size: 1.4rem; color: var(--gold-light); }
+  .experience-number { font-family: var(--font-serif); font-size: 2.8rem; font-weight: 600; color: var(--crimson); line-height: 1; margin-bottom: 0.5rem; }
+  .experience-number span { color: var(--gold); }
+  .experience-label { font-family: var(--font-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); }
+
+  /* REVIEWS */
+  #reviews-section { padding: 8rem 2rem; background: var(--warm-dark); position: relative; overflow: hidden; }
+  .reviews-bg {
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse at 50% 100%, rgba(139,26,26,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .reviews-inner { max-width: 1300px; margin: 0 auto; position: relative; z-index: 2; }
+  .reviews-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 4rem; gap: 2rem; flex-wrap: wrap; }
+  .reviews-rating-badge {
+    display: flex; align-items: center; gap: 1rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px; padding: 1rem 1.5rem;
+  }
+  .reviews-rating-number { font-family: var(--font-serif); font-size: 3rem; font-weight: 600; color: white; line-height: 1; }
+  .reviews-rating-stars { display: flex; flex-direction: column; gap: 0.25rem; }
+  .stars { display: flex; gap: 0.2rem; }
+  .stars i { font-size: 0.8rem; color: var(--gold); }
+  .reviews-rating-label { font-family: var(--font-body); font-size: 0.7rem; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; }
+  .reviews-carousel { position: relative; overflow: hidden; }
+  .reviews-track-wrapper { overflow: hidden; }
+  .reviews-track { display: flex; gap: 1.5rem; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); }
+  .review-card {
+    flex: 0 0 calc(33.333% - 1rem);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 4px; padding: 2rem;
+    position: relative; transition: all 0.3s ease;
+  }
+  .review-card:hover { background: rgba(255,255,255,0.07); border-color: rgba(201,168,76,0.25); transform: translateY(-4px); }
+  .review-quote { font-family: var(--font-serif); font-size: 3.5rem; color: rgba(201,168,76,0.2); line-height: 0.5; margin-bottom: 1rem; font-weight: 700; }
+  .review-text { font-family: var(--font-body); font-size: 0.9rem; color: rgba(255,255,255,0.65); line-height: 1.8; margin-bottom: 1.5rem; font-style: italic; }
+  .review-stars { display: flex; gap: 0.2rem; margin-bottom: 1.2rem; }
+  .review-stars i { font-size: 0.75rem; color: var(--gold); }
+  .review-author { display: flex; align-items: center; gap: 0.75rem; padding-top: 1.2rem; border-top: 1px solid rgba(255,255,255,0.06); }
+  .review-avatar {
+    width: 40px; height: 40px;
+    background: linear-gradient(135deg,var(--crimson),var(--warm-mid));
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-serif); font-size: 1rem; font-weight: 600;
+    color: var(--gold-light); flex-shrink: 0;
+  }
+  .review-author-info h4 { font-family: var(--font-body); font-size: 0.85rem; font-weight: 600; color: white; margin-bottom: 0.1rem; }
+  .review-author-info span { font-family: var(--font-body); font-size: 0.7rem; color: rgba(255,255,255,0.4); letter-spacing: 0.05em; }
+  .review-source { margin-left: auto; opacity: 0.4; font-size: 1.2rem; color: white; }
+  .reviews-controls { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 3rem; }
+  .review-nav-btn {
+    width: 44px; height: 44px; background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(201,168,76,0.25); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: all 0.3s ease;
+    color: rgba(255,255,255,0.6); font-size: 0.85rem;
+  }
+  .review-nav-btn:hover { background: var(--crimson); border-color: var(--crimson); color: white; }
+  .review-dots { display: flex; gap: 0.5rem; align-items: center; }
+  .review-dot { width: 6px; height: 6px; background: rgba(255,255,255,0.2); border-radius: 50%; cursor: pointer; transition: all 0.3s ease; }
+  .review-dot.active { width: 24px; background: var(--gold); border-radius: 3px; }
+
+  /* GALLERY */
+  #gallery-section { padding: 8rem 2rem; background: var(--cream); overflow: hidden; }
+  .gallery-inner { max-width: 1300px; margin: 0 auto; }
+  .gallery-header { text-align: center; margin-bottom: 4rem; }
+  .gallery-header .section-label { justify-content: center; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); grid-template-rows: auto auto; gap: 1rem; }
+  .gallery-item { position: relative; overflow: hidden; border-radius: 4px; cursor: pointer; }
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 2; }
+  .gallery-img-wrap { width: 100%; height: 100%; position: relative; overflow: hidden; }
+  .gallery-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+  .gallery-item:hover .gallery-img-wrap img { transform: scale(1.05); }
+  .gallery-fallback { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 0.75rem; }
+  .gallery-fallback i { font-size: 2.5rem; color: var(--gold); }
+  .gallery-fallback span { font-family: var(--font-serif); font-size: 1rem; color: rgba(255,255,255,0.6); font-style: italic; }
+  .gi-bg-1 { background: linear-gradient(135deg,#2d1212 0%,#4a1a1a 30%,#3d1a1a 60%,#1a0a0a 100%); min-height: 400px; }
+  .gi-bg-2 { background: linear-gradient(135deg,#1a1a2d 0%,#1a2d4a 50%,#0a0a1a 100%); min-height: 200px; }
+  .gi-bg-3 { background: linear-gradient(135deg,#1a2d1a 0%,#2d4a1a 50%,#0a1a0a 100%); min-height: 200px; }
+  .gi-bg-4 { background: linear-gradient(135deg,#2d2d1a 0%,#4a3a1a 50%,#1a1a0a 100%); min-height: 200px; }
+  .gi-bg-5 { background: linear-gradient(135deg,#2d1a2d 0%,#3a1a4a 50%,#1a0a1a 100%); min-height: 200px; }
+  .gallery-item-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top,rgba(17,13,6,0.8) 0%,transparent 50%);
+    opacity: 0; transition: opacity 0.3s ease;
+    display: flex; align-items: flex-end; padding: 1.5rem;
+  }
+  .gallery-item:hover .gallery-item-overlay { opacity: 1; }
+  .gallery-item-label { font-family: var(--font-serif); font-size: 1rem; color: white; font-style: italic; }
+
+  /* INFO */
+  #info-section { padding: 8rem 2rem; background: var(--cream-dark); overflow: hidden; }
+  .info-inner { max-width: 1300px; margin: 0 auto; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2rem; }
+  .info-card {
+    background: white; border: 1px solid rgba(201,168,76,0.15);
+    border-radius: 4px; padding: 2.5rem; position: relative;
+    overflow: hidden; transition: all 0.3s ease;
+  }
+  .info-card:hover { box-shadow: var(--shadow-medium); transform: translateY(-4px); }
+  .info-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg,var(--crimson),var(--gold)); }
+  .info-card-icon {
+    width: 52px; height: 52px;
+    background: linear-gradient(135deg,var(--crimson),var(--crimson-deep));
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px rgba(139,26,26,0.3);
+  }
+  .info-card-icon i { font-size: 1.1rem; color: var(--gold-light); }
+  .info-card h3 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 500; color: var(--text-primary); margin-bottom: 1rem; }
+  .hours-list { list-style: none; }
+  .hours-list li { display: flex; justify-content: space-between; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid rgba(0,0,0,0.06); font-family: var(--font-body); font-size: 0.85rem; }
+  .hours-list li:last-child { border-bottom: none; }
+  .hours-list li .day { color: var(--text-secondary); font-weight: 500; }
+  .hours-list li .time { color: var(--crimson); font-weight: 600; }
+  .hours-list li.special .day { color: var(--crimson); }
+  .contact-items { display: flex; flex-direction: column; gap: 1rem; }
+  .contact-item { display: flex; align-items: flex-start; gap: 0.75rem; text-decoration: none; transition: transform 0.2s ease; }
+  .contact-item:hover { transform: translateX(4px); }
+  .contact-item-icon {
+    width: 36px; height: 36px; background: rgba(139,26,26,0.08);
+    border: 1px solid rgba(139,26,26,0.15); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; transition: all 0.3s ease;
+  }
+  .contact-item:hover .contact-item-icon { background: var(--crimson); border-color: var(--crimson); }
+  .contact-item-icon i { font-size: 0.75rem; color: var(--crimson); transition: color 0.3s; }
+  .contact-item:hover .contact-item-icon i { color: white; }
+  .contact-item-text { display: flex; flex-direction: column; }
+  .contact-item-text span:first-child { font-family: var(--font-body); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.15rem; }
+  .contact-item-text span:last-child { font-family: var(--font-body); font-size: 0.9rem; color: var(--text-primary); font-weight: 500; line-height: 1.4; }
+  .social-grid { display: flex; flex-direction: column; gap: 0.75rem; }
+  .social-btn { display: flex; align-items: center; gap: 1rem; padding: 0.9rem 1.25rem; border-radius: 4px; text-decoration: none; transition: all 0.3s ease; border: 1px solid transparent; }
+  .social-btn.instagram { background: linear-gradient(135deg,rgba(225,48,108,0.08),rgba(193,53,132,0.08)); border-color: rgba(225,48,108,0.2); color: #E1306C; }
+  .social-btn.instagram:hover { background: linear-gradient(135deg,rgba(225,48,108,0.15),rgba(193,53,132,0.15)); transform: translateX(4px); }
+  .social-btn.facebook { background: rgba(24,119,242,0.08); border-color: rgba(24,119,242,0.2); color: #1877F2; }
+  .social-btn.facebook:hover { background: rgba(24,119,242,0.15); transform: translateX(4px); }
+  .social-btn.whatsapp { background: rgba(37,211,102,0.08); border-color: rgba(37,211,102,0.2); color: #25D366; }
+  .social-btn.whatsapp:hover { background: rgba(37,211,102,0.15); transform: translateX(4px); }
+  .social-btn.gmaps { background: rgba(234,67,53,0.08); border-color: rgba(234,67,53,0.2); color: #EA4335; }
+  .social-btn.gmaps:hover { background: rgba(234,67,53,0.15); transform: translateX(4px); }
+  .social-btn i { font-size: 1.1rem; width: 20px; text-align: center; }
+  .social-btn span { font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; }
+
+  /* CTA */
+  #cta-section { padding: 8rem 2rem; background: var(--crimson-deep); position: relative; overflow: hidden; text-align: center; }
+  .cta-bg {
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse at 30% 50%, rgba(201,168,76,0.1) 0%, transparent 50%),
+      radial-gradient(ellipse at 70% 50%, rgba(0,0,0,0.2) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .cta-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.05) 1px, transparent 1px);
+    background-size: 60px 60px; pointer-events: none;
+  }
+  .cta-inner { max-width: 700px; margin: 0 auto; position: relative; z-index: 2; }
+  .cta-cn { font-family: var(--font-chinese); font-size: 1rem; color: rgba(201,168,76,0.6); letter-spacing: 0.4em; margin-bottom: 1rem; }
+  .cta-title { font-family: var(--font-serif); font-size: clamp(2rem,5vw,3.5rem); font-weight: 300; color: white; line-height: 1.3; margin-bottom: 1.5rem; }
+  .cta-title em { font-style: italic; color: var(--gold-light); }
+  .cta-subtitle { font-family: var(--font-body); font-size: 1rem; color: rgba(255,255,255,0.6); margin-bottom: 3rem; line-height: 1.7; }
+  .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+  .btn-gold {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    background: linear-gradient(135deg,var(--gold),var(--gold-light));
+    color: var(--ink); padding: 1rem 2.5rem;
+    font-family: var(--font-body); font-size: 0.8rem; font-weight: 700;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    transition: all 0.3s ease; border: 1px solid transparent;
+  }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(201,168,76,0.5); }
+  .btn-outline-white {
+    display: inline-flex; align-items: center; gap: 0.75rem;
+    background: transparent; color: white;
+    padding: 1rem 2.5rem; font-family: var(--font-body);
+    font-size: 0.8rem; font-weight: 500;
+    letter-spacing: 0.2em; text-transform: uppercase;
+    text-decoration: none; border-radius: 2px;
+    border: 1px solid rgba(255,255,255,0.3); transition: all 0.3s ease;
+  }
+  .btn-outline-white:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.6); transform: translateY(-2px); }
+
+  /* FOOTER */
+  footer { background: var(--ink); padding: 5rem 2rem 2rem; border-top: 1px solid rgba(201,168,76,0.15); }
+  .footer-inner { max-width: 1300px; margin: 0 auto; }
+  .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem; }
+  .footer-brand { max-width: 300px; }
+  .footer-logo-cn { font-family: var(--font-chinese); font-size: 2rem; color: var(--gold); letter-spacing: 0.2em; margin-bottom: 0.25rem; }
+  .footer-logo-en { font-family: var(--font-serif); font-size: 0.85rem; color: rgba(255,255,255,0.5); letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 1.5rem; }
+  .footer-tagline { font-family: var(--font-body); font-size: 0.85rem; color: rgba(255,255,255,0.4); line-height: 1.8; margin-bottom: 1.5rem; }
+  .footer-social { display: flex; gap: 0.75rem; }
+  .footer-social a {
+    width: 36px; height: 36px; background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.5); font-size: 0.8rem;
+    text-decoration: none; transition: all 0.3s ease;
+  }
+  .footer-social a:hover { background: var(--crimson); border-color: var(--crimson); color: white; transform: translateY(-2px); }
+  .footer-col h4 {
+    font-family: var(--font-body); font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: 1.5rem; position: relative; padding-bottom: 0.75rem;
+  }
+  .footer-col h4::after { content: ''; position: absolute; bottom: 0; left: 0; width: 24px; height: 1px; background: var(--crimson); }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+  .footer-col ul li a { font-family: var(--font-body); font-size: 0.85rem; color: rgba(255,255,255,0.45); text-decoration: none; transition: color 0.3s; letter-spacing: 0.02em; cursor: pointer; }
+  .footer-col ul li a:hover { color: var(--gold-light); }
+  .footer-col ul li { font-family: var(--font-body); font-size: 0.85rem; color: rgba(255,255,255,0.45); line-height: 1.6; }
+  .footer-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.07); flex-wrap: wrap; gap: 1rem; }
+  .footer-copyright { font-family: var(--font-body); font-size: 0.75rem; color: rgba(255,255,255,0.25); letter-spacing: 0.05em; }
+  .footer-copyright span { color: var(--gold); }
+  .footer-cn-stamp { font-family: var(--font-chinese); font-size: 0.9rem; color: rgba(201,168,76,0.3); letter-spacing: 0.2em; }
+
+  /* WHATSAPP FLOAT */
+  .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; display: flex; flex-direction: column; align-items: flex-end; gap: 0.5rem; }
+  .whatsapp-float-btn {
+    width: 56px; height: 56px; background: #25D366;
+    border-radius: 50%; display: flex; align-items: center;
+    justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none; transition: all 0.3s ease; position: relative;
+  }
+  .whatsapp-float-btn::before {
+    content: ''; position: absolute; inset: -4px; border-radius: 50%;
+    border: 2px solid rgba(37,211,102,0.4); animation: waPulse 2s ease infinite;
+  }
+  @keyframes waPulse { 0%,100% { transform:scale(1); opacity:0.5; } 50% { transform:scale(1.15); opacity:0; } }
+  .whatsapp-float-btn:hover { transform: scale(1.1); box-shadow: 0 8px 30px rgba(37,211,102,0.6); }
+  .whatsapp-float-btn i { font-size: 1.4rem; color: white; }
+  .whatsapp-tooltip { background: var(--ink); color: white; font-family: var(--font-body); font-size: 0.75rem; font-weight: 500; padding: 0.4rem 0.8rem; border-radius: 4px; white-space: nowrap; opacity: 0; transform: translateX(10px); transition: all 0.3s ease; pointer-events: none; }
+  .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; transform: translateX(0); }
+
+  /* SECTION DECO */
+  .section-cn-deco { position: absolute; font-family: var(--font-chinese); font-size: 12rem; opacity: 0.025; line-height: 1; pointer-events: none; letter-spacing: 0.1em; }
+
+  /* PAGE TITLE BAR */
+  .page-title-bar { background: var(--warm-dark); padding: 8rem 2rem 4rem; text-align: center; position: relative; overflow: hidden; }
+  .page-title-bar::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  .page-title-bar .section-label { justify-content: center; }
+  .page-title-bar h1 { font-family: var(--font-serif); font-size: clamp(2rem,5vw,3.5rem); font-weight: 300; color: white; line-height: 1.2; }
+  .page-title-bar h1 em { font-style: italic; color: var(--gold-light); }
+
+  /* SHARED FOOTER SHORTHAND */
+  .shared-footer-html {
+    /* used via JS to stamp same footer everywhere */
+  }
+
+  @keyframes fadeInCard {
+    from { opacity:0; transform:translateY(16px); }
+    to   { opacity:1; transform:translateY(0); }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:1200px) {
+    .services-grid { grid-template-columns: repeat(2,1fr); }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  }
+  @media (max-width:1024px) {
+    .about-inner { grid-template-columns: 1fr; gap: 4rem; }
+    .about-visual { order: -1; display: flex; justify-content: center; }
+    .about-image-frame { max-width: 380px; }
+    .about-text { padding-left: 0; }
+    .info-grid { grid-template-columns: 1fr 1fr; }
+    .experience-grid { grid-template-columns: repeat(2,1fr); }
+    .gallery-grid { grid-template-columns: repeat(2,1fr); }
+    .gallery-item:nth-child(1) { grid-column: span 2; }
+    .review-card { flex: 0 0 calc(50% - 0.75rem); }
+  }
+  @media (max-width:768px) {
+    nav { padding: 0 1.25rem; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-content { padding: 0 1.25rem; }
+    .about-inner { gap: 3rem; }
+    .about-pillars { grid-template-columns: 1fr; }
+    .services-grid { grid-template-columns: 1fr; }
+    .experience-grid { grid-template-columns: repeat(2,1fr); }
+    .info-grid { grid-template-columns: 1fr; }
+    .reviews-header { flex-direction: column; align-items: flex-start; }
+    .review-card { flex: 0 0 100%; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item:nth-child(1) { grid-column: span 1; }
+    .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .cta-buttons { flex-direction: column; align-items: center; }
+  }
+  @media (max-width:480px) {
+    .experience-grid { grid-template-columns: repeat(2,1fr); }
+    .experience-item::after { display: none; }
+    .hero-actions { flex-direction: column; align-items: center; }
+    .btn-primary,.btn-secondary { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- WhatsApp Float -->
+<div class="whatsapp-float">
+  <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+  <a href="https://wa.me/97450872828" target="_blank" class="whatsapp-float-btn" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" onclick="navigateTo('home')" style="cursor:pointer;">
+      <span class="nav-logo-cn">博景</span>
+      <span class="nav-logo-en">Bojing Body Care</span>
+    </a>
+    <ul class="nav-links">
+      <li><a onclick="navigateTo('home')"    id="nav-home">Home</a></li>
+      <li><a onclick="navigateTo('about')"   id="nav-about">About</a></li>
+      <li><a onclick="navigateTo('services')" id="nav-services">Services</a></li>
+      <li><a onclick="navigateTo('reviews')" id="nav-reviews">Reviews</a></li>
+      <li><a onclick="navigateTo('gallery')" id="nav-gallery">Gallery</a></li>
+      <li><a onclick="navigateTo('contact')" id="nav-contact">Contact</a></li>
+      <li><a href="tel:+97450862828" class="nav-cta"><i class="fas fa-phone"></i> Book Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a onclick="navigateTo('home');    closeMobileNav();">Home</a>
+  <a onclick="navigateTo('about');   closeMobileNav();">About</a>
+  <a onclick="navigateTo('services');closeMobileNav();">Services</a>
+  <a onclick="navigateTo('reviews'); closeMobileNav();">Reviews</a>
+  <a onclick="navigateTo('gallery'); closeMobileNav();">Gallery</a>
+  <a onclick="navigateTo('contact'); closeMobileNav();">Contact</a>
+  <a href="tel:+97450862828" onclick="closeMobileNav()" style="color:var(--gold);border-bottom:none;"><i class="fas fa-phone"></i> Book Now →</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE: HOME  (full landing page)
+═══════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- ── HERO ── -->
+  <section id="hero-section">
+    <div class="hero-bg">
+      <div class="hero-pattern"></div>
+      <div class="hero-grid"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="hero-deco-left"></div>
+      <div class="hero-deco-right"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        <span>Authentic Chinese Wellness — Doha, Qatar</span>
+        <div class="hero-badge-dot"></div>
+      </div>
+      <div class="hero-cn-title">博景养生</div>
+      <h1 class="hero-title">Restore Your Body.<br><em>Renew Your Spirit.</em></h1>
+      <div class="hero-divider">
+        <div class="hero-divider-line"></div>
+        <div class="hero-divider-symbol">中 华</div>
+        <div class="hero-divider-line"></div>
+      </div>
+      <p class="hero-subtitle">Ancient Chinese healing traditions, delivered in the heart of Doha. Massage, cupping, spa, sauna, and ladies salon — your sanctuary of total wellness awaits.</p>
+      <div class="hero-actions">
+        <a href="tel:+97450862828" class="btn-primary"><i class="fas fa-phone"></i> Book Now</a>
+        <a onclick="document.getElementById('services-home').scrollIntoView({behavior:'smooth'})" class="btn-secondary" style="cursor:pointer;"><i class="fas fa-spa"></i> Our Services</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>Traditional Chinese Massage</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Cupping Therapy</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Ladies Salon</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Sauna &amp; Spa</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Relaxation &amp; Stress Relief</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Zone 56, Doha Qatar</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Open Till 2AM</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Traditional Chinese Massage</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Cupping Therapy</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Ladies Salon</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Sauna &amp; Spa</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Relaxation &amp; Stress Relief</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Zone 56, Doha Qatar</span><div class="marquee-dot"></div></div>
+      <div class="marquee-item"><span>Open Till 2AM</span><div class="marquee-dot"></div></div>
+    </div>
+  </div>
+
+  <!-- ── ABOUT (home) ── -->
+  <section id="about-section" style="padding:8rem 2rem;background:var(--cream);overflow:hidden;">
+    <span class="section-cn-deco" style="top:-2rem;right:-3rem;color:var(--crimson);">养</span>
+    <div class="about-inner">
+      <div class="about-visual fade-left">
+        <div class="about-image-frame">
+          <div class="about-image-bg">
+            <div class="about-cn-watermark">博景</div>
+            <div class="about-illustration">
+              <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="150" cy="200" r="60" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <circle cx="150" cy="200" r="40" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <circle cx="150" cy="200" r="20" stroke="#C9A84C" stroke-width="1"   opacity="0.6"/>
+                <ellipse cx="150" cy="140" rx="20" ry="40" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="150" cy="260" rx="20" ry="40" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="90"  cy="200" rx="40" ry="20" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="210" cy="200" rx="40" ry="20" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="108" cy="158" rx="20" ry="40" fill="rgba(201,168,76,0.1)"  stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(-45 108 158)"/>
+                <ellipse cx="192" cy="158" rx="20" ry="40" fill="rgba(201,168,76,0.1)"  stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(45 192 158)"/>
+                <ellipse cx="108" cy="242" rx="20" ry="40" fill="rgba(201,168,76,0.1)"  stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(45 108 242)"/>
+                <ellipse cx="192" cy="242" rx="20" ry="40" fill="rgba(201,168,76,0.1)"  stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(-45 192 242)"/>
+                <circle cx="150" cy="200" r="8" fill="#C9A84C" opacity="0.6"/>
+                <line x1="150" y1="50"  x2="150" y2="80"  stroke="#C9A84C" stroke-width="1"   opacity="0.4"/>
+                <line x1="130" y1="60"  x2="170" y2="60"  stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+                <line x1="150" y1="320" x2="150" y2="350" stroke="#C9A84C" stroke-width="1"   opacity="0.4"/>
+                <line x1="130" y1="340" x2="170" y2="340" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+                <path d="M 40 100 Q 60 120 40 140"   stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 260 100 Q 240 120 260 140" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 40 260 Q 60 280 40 300"   stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 260 260 Q 240 280 260 300" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="about-frame-border">
+            <div class="about-frame-corner tl"></div>
+            <div class="about-frame-corner tr"></div>
+            <div class="about-frame-corner bl"></div>
+            <div class="about-frame-corner br"></div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-number">5★</div>
+            <div class="about-stat-label">Google Rated</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label fade-up"><div class="section-label-line"></div><span>Our Story</span></div>
+        <h2 class="section-title fade-up delay-1">Ancient Wisdom,<br><em>Modern Sanctuary</em></h2>
+        <p class="about-lead fade-up delay-2">"Bojing" — where the art of Chinese healing meets the comfort of a modern wellness retreat in the heart of Doha.</p>
+        <p class="about-body fade-up delay-3">Bojing Chinese Body Care is an authentic Chinese wellness center located in Doha, Qatar. We specialise in traditional Chinese massage, cupping therapy, spa treatments, sauna, and a dedicated ladies salon — all delivered by experienced practitioners who honour the time-tested healing traditions of China. Whether you seek relief from daily stress, muscle tension, or simply a moment of pure restoration, Bojing is your personal sanctuary.</p>
+        <div class="about-pillars">
+          <div class="about-pillar fade-up delay-2">
+            <div class="about-pillar-icon"><i class="fas fa-hands"></i></div>
+            <div class="about-pillar-text"><h4>Authentic Technique</h4><p>Traditional Chinese methods, faithfully preserved</p></div>
+          </div>
+          <div class="about-pillar fade-up delay-3">
+            <div class="about-pillar-icon"><i class="fas fa-leaf"></i></div>
+            <div class="about-pillar-text"><h4>Holistic Wellness</h4><p>Body, mind &amp; spirit in perfect balance</p></div>
+          </div>
+          <div class="about-pillar fade-up delay-4">
+            <div class="about-pillar-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="about-pillar-text"><h4>Trusted Care</h4><p>Safe, professional, and deeply therapeutic</p></div>
+          </div>
+          <div class="about-pillar fade-up delay-5">
+            <div class="about-pillar-icon"><i class="fas fa-moon"></i></div>
+            <div class="about-pillar-text"><h4>Open Late</h4><p>Available until 2AM for your convenience</p></div>
+          </div>
+        </div>
+        <div class="fade-up delay-5">
+          <a href="tel:+97450862828" class="btn-primary"><i class="fas fa-phone"></i> Book Your Session</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE STRIP (home) ── -->
+  <section id="experience-section" style="padding:5rem 2rem;background:var(--cream-dark);position:relative;overflow:hidden;">
+    <div class="experience-inner">
+      <div class="experience-grid">
+        <div class="experience-item fade-up delay-1">
+          <div class="experience-icon"><i class="fas fa-spa"></i></div>
+          <div class="experience-number">5<span>+</span></div>
+          <div class="experience-label">Wellness Services</div>
+        </div>
+        <div class="experience-item fade-up delay-2">
+          <div class="experience-icon"><i class="fas fa-clock"></i></div>
+          <div class="experience-number">16<span>h</span></div>
+          <div class="experience-label">Open Daily</div>
+        </div>
+        <div class="experience-item fade-up delay-3">
+          <div class="experience-icon"><i class="fas fa-star"></i></div>
+          <div class="experience-number">5<span>★</span></div>
+          <div class="experience-label">Google Rated</div>
+        </div>
+        <div class="experience-item fade-up delay-4">
+          <div class="experience-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="experience-number">1</div>
+          <div class="experience-label">Location in Doha</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES (home) ── -->
+  <section id="services-home" style="padding:8rem 2rem;background:var(--warm-dark);position:relative;overflow:hidden;">
+    <div class="services-bg-pattern"></div>
+    <div class="services-grid-pattern"></div>
+    <span class="section-cn-deco" style="bottom:-3rem;left:-3rem;color:var(--gold);">治</span>
+    <div class="services-inner">
+      <div class="services-header">
+        <div class="section-label fade-up" style="justify-content:center;">
+          <div class="section-label-line"></div><span>What We Offer</span><div class="section-label-line"></div>
+        </div>
+        <h2 class="section-title light fade-up delay-1">Our <em>Healing</em> Services</h2>
+        <p class="fade-up delay-2">Authentic Chinese wellness treatments designed to restore harmony to your body and mind</p>
+      </div>
+      <div class="services-tabs fade-up delay-2">
+        <button class="service-tab active" onclick="filterServicesHome('all',event)">All Services</button>
+        <button class="service-tab" onclick="filterServicesHome('massage',event)">Massage</button>
+        <button class="service-tab" onclick="filterServicesHome('cupping',event)">Cupping</button>
+        <button class="service-tab" onclick="filterServicesHome('salon',event)">Ladies Salon</button>
+        <button class="service-tab" onclick="filterServicesHome('spa',event)">Spa &amp; Sauna</button>
+      </div>
+      <div class="services-grid" id="servicesGridHome">
+        <div class="service-card featured active" data-category="massage">
+          <span class="service-card-badge">Popular</span>
+          <div class="service-card-icon"><i class="fas fa-hands"></i></div>
+          <div class="service-card-cn">中式按摩</div>
+          <h3 class="service-card-name">Traditional Chinese Massage</h3>
+          <p class="service-card-desc">Our signature full-body Chinese massage targets pressure points and meridians to release tension, improve circulation, and restore your body's natural energy flow.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 60 – 90 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="massage">
+          <div class="service-card-icon"><i class="fas fa-person-walking"></i></div>
+          <div class="service-card-cn">背部按摩</div>
+          <h3 class="service-card-name">Deep Tissue Back Massage</h3>
+          <p class="service-card-desc">Targeted deep tissue work on the back, shoulders, and neck. Ideal for office workers and those needing focused muscular relief and postural restoration.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 30 – 60 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="massage">
+          <div class="service-card-icon"><i class="fas fa-spa"></i></div>
+          <div class="service-card-cn">头足按摩</div>
+          <h3 class="service-card-name">Head &amp; Foot Reflexology</h3>
+          <p class="service-card-desc">A deeply relaxing combination of scalp massage and foot reflexology — stimulating nerve endings and relieving whole-body fatigue.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 45 – 60 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card featured active" data-category="cupping">
+          <span class="service-card-badge">Therapeutic</span>
+          <div class="service-card-icon"><i class="fas fa-fire"></i></div>
+          <div class="service-card-cn">拔罐疗法</div>
+          <h3 class="service-card-name">Traditional Cupping Therapy</h3>
+          <p class="service-card-desc">Ancient suction-cup technique to stimulate blood flow, ease muscle tension, and draw toxins from the body. Highly effective for pain relief and deep relaxation.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 30 – 60 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="cupping">
+          <div class="service-card-icon"><i class="fas fa-circle-dot"></i></div>
+          <div class="service-card-cn">按摩拔罐</div>
+          <h3 class="service-card-name">Cupping + Massage Combo</h3>
+          <p class="service-card-desc">The best of both worlds — cupping therapy combined with a traditional Chinese massage for an intensive, full-spectrum healing session.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 90 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card featured active" data-category="salon">
+          <span class="service-card-badge">Ladies Only</span>
+          <div class="service-card-icon"><i class="fas fa-cut"></i></div>
+          <div class="service-card-cn">女士沙龙</div>
+          <h3 class="service-card-name">Ladies Salon</h3>
+          <p class="service-card-desc">A dedicated ladies-only salon offering a full range of beauty treatments in a private, comfortable setting. Hair, skin, and beauty care at its finest.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-venus"></i> Ladies Only</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="spa">
+          <div class="service-card-icon"><i class="fas fa-hot-tub-person"></i></div>
+          <div class="service-card-cn">桑拿浴</div>
+          <h3 class="service-card-name">Sauna</h3>
+          <p class="service-card-desc">Let penetrating heat melt away stress, open your pores, and revitalise your body. A powerful tool for detoxification, relaxation, and muscle recovery.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> Per session</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="spa">
+          <div class="service-card-icon"><i class="fas fa-droplet"></i></div>
+          <div class="service-card-cn">水疗护理</div>
+          <h3 class="service-card-name">Spa Treatments</h3>
+          <p class="service-card-desc">Signature spa treatments crafted to pamper your skin, calm your nervous system, and deliver a head-to-toe sense of renewal.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-clock"></i> 60 – 120 min</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="service-card active" data-category="massage spa">
+          <div class="service-card-icon"><i class="fas fa-yin-yang"></i></div>
+          <div class="service-card-cn">全套放松</div>
+          <h3 class="service-card-name">Full Relaxation Package</h3>
+          <p class="service-card-desc">Our ultimate wellness package combining massage, sauna, and spa in one seamless, restorative experience for a complete mind-body reset.</p>
+          <div class="service-card-footer">
+            <span class="service-card-tag"><i class="fas fa-star"></i> Best Value</span>
+            <a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;" class="fade-up delay-3">
+        <p style="color:rgba(255,255,255,0.4);font-size:0.9rem;margin-bottom:1.5rem;font-family:var(--font-body);">For pricing, availability, and customised packages, call us or message on WhatsApp.</p>
+        <a href="https://wa.me/97450872828" target="_blank" class="btn-secondary" style="color:#25D366;border-color:rgba(37,211,102,0.3);"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REVIEWS (home) ── -->
+  <section id="reviews-home" style="padding:8rem 2rem;background:var(--warm-dark);position:relative;overflow:hidden;">
+    <div class="reviews-bg"></div>
+    <div class="reviews-inner">
+      <div class="reviews-header fade-up">
+        <div>
+          <div class="section-label"><div class="section-label-line"></div><span>Client Reviews</span></div>
+          <h2 class="section-title light">What Our <em>Guests</em> Say</h2>
+        </div>
+        <div class="reviews-rating-badge">
+          <div class="reviews-rating-number">5.0</div>
+          <div class="reviews-rating-stars">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <div class="reviews-rating-label">Google Reviews</div>
+            <div class="reviews-rating-label" style="color:rgba(255,255,255,0.6);font-size:0.8rem;margin-top:2px;">Bojing Chinese Body Care</div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-carousel fade-up delay-2">
+        <div class="reviews-track-wrapper">
+          <div class="reviews-track" id="reviewsTrackHome">
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">Absolutely amazing experience! The therapists are very professional and skilled. The traditional Chinese massage was exactly what my body needed — I felt completely rejuvenated.</p>
+              <div class="review-author">
+                <div class="review-avatar">A</div>
+                <div class="review-author-info"><h4>Ahmed Al-Rashid</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">The cupping therapy session was incredible. I have been suffering from back pain for months and after just one session I felt a significant difference. So relaxing!</p>
+              <div class="review-author">
+                <div class="review-avatar">S</div>
+                <div class="review-author-info"><h4>Sara M.</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">Best massage place in Doha, hands down. Authentic Chinese techniques, very clean facility, and professional staff. The foot reflexology here is on another level.</p>
+              <div class="review-author">
+                <div class="review-avatar">M</div>
+                <div class="review-author-info"><h4>Mohammed K.</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">I visited Bojing with my wife and we both had an amazing experience. The ladies salon is wonderful — private and beautifully done. A hidden gem in Doha!</p>
+              <div class="review-author">
+                <div class="review-avatar">F</div>
+                <div class="review-author-info"><h4>Faisal &amp; Family</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">Outstanding service from start to finish. True professionals trained in authentic Chinese healing methods. The sauna experience was a perfect bonus!</p>
+              <div class="review-author">
+                <div class="review-avatar">R</div>
+                <div class="review-author-info"><h4>Rania H.</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">Went for the first time after a recommendation and I cannot believe how good it was. The full body massage was deeply therapeutic. The atmosphere feels like you're in China itself.</p>
+              <div class="review-author">
+                <div class="review-avatar">J</div>
+                <div class="review-author-info"><h4>James T.</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">I come here every week now. The therapists remember your preferences, the service is consistent. My chronic shoulder tension has improved dramatically since starting regular sessions.</p>
+              <div class="review-author">
+                <div class="review-avatar">L</div>
+                <div class="review-author-info"><h4>Layla Al-Mansoori</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+            <div class="review-card">
+              <div class="review-quote">"</div>
+              <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="review-text">Exceptional value and truly exceptional quality. None come close to the authentic Chinese experience you get here. The cupping + massage combo is my absolute favourite.</p>
+              <div class="review-author">
+                <div class="review-avatar">K</div>
+                <div class="review-author-info"><h4>Khaled N.</h4><span>Google Review · Doha</span></div>
+                <i class="fab fa-google review-source"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-controls fade-up delay-3">
+        <button class="review-nav-btn" id="reviewPrevHome" aria-label="Previous"><i class="fas fa-arrow-left"></i></button>
+        <div class="review-dots" id="reviewDotsHome"></div>
+        <button class="review-nav-btn" id="reviewNextHome" aria-label="Next"><i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div style="text-align:center;margin-top:2rem;" class="fade-up delay-4">
+        <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="btn-secondary" style="color:rgba(255,255,255,0.6);border-color:rgba(255,255,255,0.15);">
+          <i class="fab fa-google"></i> Read All Reviews on Google
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY (home) ── -->
+  <section id="gallery-home" style="padding:8rem 2rem;background:var(--cream);overflow:hidden;">
+    <div class="gallery-inner">
+      <div class="gallery-header">
+        <div class="section-label fade-up" style="justify-content:center;">
+          <div class="section-label-line"></div><span>Our Space</span><div class="section-label-line"></div>
+        </div>
+        <h2 class="section-title fade-up delay-1">A Sanctuary of <em>Tranquillity</em></h2>
+        <p class="fade-up delay-2" style="color:var(--text-secondary);margin-top:0.75rem;font-family:var(--font-body);font-size:0.95rem;">
+          Step inside Bojing Chinese Body Care — where every detail is designed for your comfort
+        </p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in delay-1">
+          <div class="gallery-img-wrap gi-bg-1" style="min-height:400px;">
+            <img src="https://scontent.cdninstagram.com/v/t51.2885-15/e35/p1080x1080/bojing_main.jpg" alt="Bojing – Treatment Rooms"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-spa"></i><span>Treatment Rooms</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Private Treatment Rooms</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-2">
+          <div class="gallery-img-wrap gi-bg-2" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_2" alt="Bojing – Massage"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-hands"></i><span>Massage Therapy</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Massage Therapy</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-3">
+          <div class="gallery-img-wrap gi-bg-3" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_3" alt="Bojing – Cupping"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-fire"></i><span>Cupping Therapy</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Cupping Therapy</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-4">
+          <div class="gallery-img-wrap gi-bg-4" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_4" alt="Bojing – Sauna"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-hot-tub-person"></i><span>Sauna Suite</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Sauna Suite</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-5">
+          <div class="gallery-img-wrap gi-bg-5" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_5" alt="Bojing – Ladies Salon"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-cut"></i><span>Ladies Salon</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Ladies Salon</span></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:2.5rem;" class="fade-up delay-4">
+        <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank" class="btn-secondary">
+          <i class="fab fa-instagram"></i> Follow Us on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT / INFO (home) ── -->
+  <section id="contact-home" style="padding:8rem 2rem;background:var(--cream-dark);overflow:hidden;">
+    <div class="info-inner">
+      <div style="text-align:center;margin-bottom:4rem;">
+        <div class="section-label fade-up" style="justify-content:center;">
+          <div class="section-label-line"></div><span>Find Us</span><div class="section-label-line"></div>
+        </div>
+        <h2 class="section-title fade-up delay-1">Visit <em>Bojing</em> Today</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info-card fade-up delay-1">
+          <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+          <h3>Opening Hours</h3>
+          <ul class="hours-list">
+            <li><span class="day">Monday – Thursday</span><span class="time">10:00 AM – 2:00 AM</span></li>
+            <li class="special"><span class="day">Friday</span><span class="time">12:30 PM – 2:00 AM</span></li>
+            <li><span class="day">Saturday – Sunday</span><span class="time">10:00 AM – 2:00 AM</span></li>
+          </ul>
+          <div style="margin-top:1rem;padding:0.75rem;background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.15);border-radius:4px;">
+            <p style="font-family:var(--font-body);font-size:0.78rem;color:var(--text-light);line-height:1.5;"><i class="fas fa-info-circle" style="color:var(--gold);margin-right:0.4rem;"></i>Open 7 days a week. Late night sessions available until 2:00 AM.</p>
+          </div>
+        </div>
+        <div class="info-card fade-up delay-2">
+          <div class="info-card-icon"><i class="fas fa-phone"></i></div>
+          <h3>Contact Us</h3>
+          <div class="contact-items">
+            <a href="tel:+97450862828" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-item-text"><span>Phone (Book Now)</span><span>+974 5086 2828</span></div>
+            </a>
+            <a href="https://wa.me/97450872828" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-item-text"><span>WhatsApp</span><span>+974 5087 2828</span></div>
+            </a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-text"><span>Address</span><span>Zone 56, Street 819, Haloul Street, Ground Floor, Doha</span></div>
+            </a>
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fab fa-instagram"></i></div>
+              <div class="contact-item-text"><span>Instagram</span><span>@bojing_chinese_bodycare</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="info-card fade-up delay-3">
+          <div class="info-card-icon"><i class="fas fa-share-nodes"></i></div>
+          <h3>Connect &amp; Book</h3>
+          <div class="social-grid">
+            <a href="tel:+97450862828" class="social-btn" style="background:rgba(139,26,26,0.08);border-color:rgba(139,26,26,0.2);color:var(--crimson);">
+              <i class="fas fa-phone"></i><span>Call to Book Now</span>
+            </a>
+            <a href="https://wa.me/97450872828" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i><span>Chat on WhatsApp</span></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i><span>Follow on Facebook</span></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="social-btn gmaps"><i class="fab fa-google"></i><span>View on Google Maps</span></a>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:3rem;border-radius:4px;overflow:hidden;border:1px solid rgba(201,168,76,0.15);box-shadow:var(--shadow-soft);" class="fade-up delay-3">
+        <div style="background:linear-gradient(135deg,var(--warm-dark),var(--ink-soft));padding:3rem 2rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.5rem;">
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,var(--crimson),var(--crimson-deep));border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(139,26,26,0.4);">
+            <i class="fas fa-map-marker-alt" style="font-size:1.4rem;color:var(--gold-light);"></i>
+          </div>
+          <div>
+            <div style="font-family:var(--font-serif);font-size:1.3rem;color:white;margin-bottom:0.5rem;">Zone 56, Street 819, Haloul Street</div>
+            <div style="font-family:var(--font-body);font-size:0.85rem;color:rgba(255,255,255,0.5);letter-spacing:0.05em;">Ground Floor, Doha, Qatar</div>
+          </div>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="btn-primary" style="background:linear-gradient(135deg,var(--gold),#b8922c);color:var(--ink);border-color:transparent;font-weight:700;">
+              <i class="fas fa-directions"></i> Get Directions
+            </a>
+            <a href="tel:+97450862828" class="btn-primary"><i class="fas fa-phone"></i> Call Us Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA (home) ── -->
+  <section id="cta-section" style="padding:8rem 2rem;background:var(--crimson-deep);position:relative;overflow:hidden;text-align:center;">
+    <div class="cta-bg"></div>
+    <div class="cta-grid"></div>
+    <div class="cta-inner">
+      <div class="cta-cn fade-up">博景养生 · 心灵归宿</div>
+      <h2 class="cta-title fade-up delay-1">Your Journey to<br><em>Wellness Begins Now</em></h2>
+      <p class="cta-subtitle fade-up delay-2">Don't wait to feel better. Book your session at Bojing Chinese Body Care today and experience the ancient art of Chinese healing right here in Doha.</p>
+      <div class="cta-buttons fade-up delay-3">
+        <a href="tel:+97450862828" class="btn-gold"><i class="fas fa-phone"></i> Call to Book Now</a>
+        <a href="https://wa.me/97450872828" target="_blank" class="btn-outline-white"><i class="fab fa-whatsapp"></i> Message on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER (home) ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div>
+          <div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar. Bringing ancient healing traditions to the modern world.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a onclick="navigateTo('services')">Traditional Chinese Massage</a></li>
+            <li><a onclick="navigateTo('services')">Deep Tissue Back Massage</a></li>
+            <li><a onclick="navigateTo('services')">Head &amp; Foot Reflexology</a></li>
+            <li><a onclick="navigateTo('services')">Cupping Therapy</a></li>
+            <li><a onclick="navigateTo('services')">Ladies Salon</a></li>
+            <li><a onclick="navigateTo('services')">Sauna</a></li>
+            <li><a onclick="navigateTo('services')">Spa Treatments</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a onclick="navigateTo('home')">Home</a></li>
+            <li><a onclick="navigateTo('about')">About Bojing</a></li>
+            <li><a onclick="navigateTo('services')">Services</a></li>
+            <li><a onclick="navigateTo('reviews')">Reviews</a></li>
+            <li><a onclick="navigateTo('gallery')">Our Space</a></li>
+            <li><a onclick="navigateTo('contact')">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;font-size:0.75rem;"></i>+974 5086 2828</li>
+            <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;font-size:0.75rem;"></i>+974 5087 2828</li>
+            <li style="line-height:1.6;"><i class="fas fa-map-marker-alt" style="color:var(--crimson);margin-right:0.5rem;font-size:0.75rem;"></i>Zone 56, Street 819, Haloul Street, Ground Floor, Doha, Qatar</li>
+            <li style="margin-top:0.5rem;"><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;font-size:0.75rem;"></i>Sat–Thu: 10AM – 2AM</li>
+            <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;font-size:0.75rem;"></i>Friday: 12:30PM – 2AM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved. Doha, Qatar.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+
+</div><!-- end page-home -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: ABOUT
+═══════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="page-title-bar">
+    <div style="position:relative;z-index:2;">
+      <div class="section-label" style="justify-content:center;margin-bottom:1rem;">
+        <div class="section-label-line"></div><span>Our Story</span><div class="section-label-line"></div>
+      </div>
+      <h1>Ancient Wisdom, <em>Modern Sanctuary</em></h1>
+    </div>
+  </div>
+  <section id="about-section" style="padding:8rem 2rem;background:var(--cream);overflow:hidden;">
+    <span class="section-cn-deco" style="top:-2rem;right:-3rem;color:var(--crimson);">养</span>
+    <div class="about-inner">
+      <div class="about-visual fade-left">
+        <div class="about-image-frame">
+          <div class="about-image-bg">
+            <div class="about-cn-watermark">博景</div>
+            <div class="about-illustration">
+              <svg viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="150" cy="200" r="60" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <circle cx="150" cy="200" r="40" stroke="#C9A84C" stroke-width="0.5" opacity="0.4"/>
+                <circle cx="150" cy="200" r="20" stroke="#C9A84C" stroke-width="1" opacity="0.6"/>
+                <ellipse cx="150" cy="140" rx="20" ry="40" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="150" cy="260" rx="20" ry="40" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="90" cy="200" rx="40" ry="20" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="210" cy="200" rx="40" ry="20" fill="rgba(201,168,76,0.15)" stroke="#C9A84C" stroke-width="0.5" opacity="0.6"/>
+                <ellipse cx="108" cy="158" rx="20" ry="40" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(-45 108 158)"/>
+                <ellipse cx="192" cy="158" rx="20" ry="40" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(45 192 158)"/>
+                <ellipse cx="108" cy="242" rx="20" ry="40" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(45 108 242)"/>
+                <ellipse cx="192" cy="242" rx="20" ry="40" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="0.5" opacity="0.5" transform="rotate(-45 192 242)"/>
+                <circle cx="150" cy="200" r="8" fill="#C9A84C" opacity="0.6"/>
+                <line x1="150" y1="50" x2="150" y2="80" stroke="#C9A84C" stroke-width="1" opacity="0.4"/>
+                <line x1="130" y1="60" x2="170" y2="60" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+                <line x1="150" y1="320" x2="150" y2="350" stroke="#C9A84C" stroke-width="1" opacity="0.4"/>
+                <line x1="130" y1="340" x2="170" y2="340" stroke="#C9A84C" stroke-width="0.5" opacity="0.3"/>
+                <path d="M 40 100 Q 60 120 40 140" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 260 100 Q 240 120 260 140" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 40 260 Q 60 280 40 300" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+                <path d="M 260 260 Q 240 280 260 300" stroke="#C9A84C" stroke-width="0.5" fill="none" opacity="0.3"/>
+              </svg>
+            </div>
+          </div>
+          <div class="about-frame-border">
+            <div class="about-frame-corner tl"></div><div class="about-frame-corner tr"></div>
+            <div class="about-frame-corner bl"></div><div class="about-frame-corner br"></div>
+          </div>
+          <div class="about-stat-card">
+            <div class="about-stat-number">5★</div>
+            <div class="about-stat-label">Google Rated</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-label fade-up"><div class="section-label-line"></div><span>Our Story</span></div>
+        <h2 class="section-title fade-up delay-1">Ancient Wisdom,<br><em>Modern Sanctuary</em></h2>
+        <p class="about-lead fade-up delay-2">"Bojing" — where the art of Chinese healing meets the comfort of a modern wellness retreat in the heart of Doha.</p>
+        <p class="about-body fade-up delay-3">Bojing Chinese Body Care is an authentic Chinese wellness center located in Doha, Qatar. We specialise in traditional Chinese massage, cupping therapy, spa treatments, sauna, and a dedicated ladies salon — all delivered by experienced practitioners who honour the time-tested healing traditions of China. Whether you seek relief from daily stress, muscle tension, or simply a moment of pure restoration, Bojing is your personal sanctuary.</p>
+        <div class="about-pillars">
+          <div class="about-pillar fade-up delay-2"><div class="about-pillar-icon"><i class="fas fa-hands"></i></div><div class="about-pillar-text"><h4>Authentic Technique</h4><p>Traditional Chinese methods, faithfully preserved</p></div></div>
+          <div class="about-pillar fade-up delay-3"><div class="about-pillar-icon"><i class="fas fa-leaf"></i></div><div class="about-pillar-text"><h4>Holistic Wellness</h4><p>Body, mind &amp; spirit in perfect balance</p></div></div>
+          <div class="about-pillar fade-up delay-4"><div class="about-pillar-icon"><i class="fas fa-shield-alt"></i></div><div class="about-pillar-text"><h4>Trusted Care</h4><p>Safe, professional, and deeply therapeutic</p></div></div>
+          <div class="about-pillar fade-up delay-5"><div class="about-pillar-icon"><i class="fas fa-moon"></i></div><div class="about-pillar-text"><h4>Open Late</h4><p>Available until 2AM for your convenience</p></div></div>
+        </div>
+        <div class="fade-up delay-5"><a href="tel:+97450862828" class="btn-primary"><i class="fas fa-phone"></i> Book Your Session</a></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div>
+          <div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a onclick="navigateTo('home')">Home</a></li>
+          <li><a onclick="navigateTo('about')">About</a></li>
+          <li><a onclick="navigateTo('services')">Services</a></li>
+          <li><a onclick="navigateTo('reviews')">Reviews</a></li>
+          <li><a onclick="navigateTo('gallery')">Gallery</a></li>
+          <li><a onclick="navigateTo('contact')">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;"></i>+974 5086 2828</li>
+          <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;"></i>+974 5087 2828</li>
+        </ul></div>
+        <div class="footer-col"><h4>Hours</h4><ul>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Sat–Thu: 10AM–2AM</li>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Fri: 12:30PM–2AM</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- end page-about -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: SERVICES
+═══════════════════════════════════════════ -->
+<div id="page-services" class="page">
+  <div class="page-title-bar">
+    <div style="position:relative;z-index:2;">
+      <div class="section-label" style="justify-content:center;margin-bottom:1rem;">
+        <div class="section-label-line"></div><span>What We Offer</span><div class="section-label-line"></div>
+      </div>
+      <h1>Our <em>Healing</em> Services</h1>
+    </div>
+  </div>
+  <section id="services-section" style="padding:8rem 2rem;background:var(--warm-dark);position:relative;overflow:hidden;">
+    <div class="services-bg-pattern"></div>
+    <div class="services-grid-pattern"></div>
+    <span class="section-cn-deco" style="bottom:-3rem;left:-3rem;color:var(--gold);">治</span>
+    <div class="services-inner">
+      <div class="services-header">
+        <p class="fade-up">Authentic Chinese wellness treatments designed to restore harmony to your body and mind</p>
+      </div>
+      <div class="services-tabs fade-up delay-1">
+        <button class="service-tab active" onclick="filterServices('all',event)">All Services</button>
+        <button class="service-tab" onclick="filterServices('massage',event)">Massage</button>
+        <button class="service-tab" onclick="filterServices('cupping',event)">Cupping</button>
+        <button class="service-tab" onclick="filterServices('salon',event)">Ladies Salon</button>
+        <button class="service-tab" onclick="filterServices('spa',event)">Spa &amp; Sauna</button>
+      </div>
+      <div class="services-grid" id="servicesGrid">
+        <div class="service-card featured active" data-category="massage">
+          <span class="service-card-badge">Popular</span>
+          <div class="service-card-icon"><i class="fas fa-hands"></i></div>
+          <div class="service-card-cn">中式按摩</div>
+          <h3 class="service-card-name">Traditional Chinese Massage</h3>
+          <p class="service-card-desc">Our signature full-body Chinese massage targets pressure points and meridians to release tension, improve circulation, and restore your body's natural energy flow. Performed by experienced Chinese therapists.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 60 – 90 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="massage">
+          <div class="service-card-icon"><i class="fas fa-person-walking"></i></div>
+          <div class="service-card-cn">背部按摩</div>
+          <h3 class="service-card-name">Deep Tissue Back Massage</h3>
+          <p class="service-card-desc">Targeted deep tissue work on the back, shoulders, and neck. Ideal for office workers, those with chronic tension, or anyone needing focused muscular relief and postural restoration.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 30 – 60 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="massage">
+          <div class="service-card-icon"><i class="fas fa-spa"></i></div>
+          <div class="service-card-cn">头足按摩</div>
+          <h3 class="service-card-name">Head &amp; Foot Reflexology</h3>
+          <p class="service-card-desc">A deeply relaxing combination of scalp massage and foot reflexology — two of Chinese medicine's most powerful healing techniques — stimulating nerve endings and relieving whole-body fatigue.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 45 – 60 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card featured active" data-category="cupping">
+          <span class="service-card-badge">Therapeutic</span>
+          <div class="service-card-icon"><i class="fas fa-fire"></i></div>
+          <div class="service-card-cn">拔罐疗法</div>
+          <h3 class="service-card-name">Traditional Cupping Therapy</h3>
+          <p class="service-card-desc">An ancient Chinese healing technique using suction cups to stimulate blood flow, ease muscle tension, and draw toxins from the body. Highly effective for pain relief and deep relaxation.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 30 – 60 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="cupping">
+          <div class="service-card-icon"><i class="fas fa-circle-dot"></i></div>
+          <div class="service-card-cn">按摩拔罐</div>
+          <h3 class="service-card-name">Cupping + Massage Combo</h3>
+          <p class="service-card-desc">Combine cupping therapy with a traditional Chinese massage for an intensive, full-spectrum healing session that targets both surface tension and deep muscular layers.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 90 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card featured active" data-category="salon">
+          <span class="service-card-badge">Ladies Only</span>
+          <div class="service-card-icon"><i class="fas fa-cut"></i></div>
+          <div class="service-card-cn">女士沙龙</div>
+          <h3 class="service-card-name">Ladies Salon</h3>
+          <p class="service-card-desc">A dedicated ladies-only salon offering a full range of beauty treatments in a private, comfortable setting. Hair, skin, and beauty care tailored to make you look and feel your absolute best.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-venus"></i> Ladies Only</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="spa">
+          <div class="service-card-icon"><i class="fas fa-hot-tub-person"></i></div>
+          <div class="service-card-cn">桑拿浴</div>
+          <h3 class="service-card-name">Sauna</h3>
+          <p class="service-card-desc">Let the penetrating heat melt away stress, open your pores, and revitalise your body at the cellular level. A powerful tool for detoxification, relaxation, and muscle recovery.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> Per session</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="spa">
+          <div class="service-card-icon"><i class="fas fa-droplet"></i></div>
+          <div class="service-card-cn">水疗护理</div>
+          <h3 class="service-card-name">Spa Treatments</h3>
+          <p class="service-card-desc">Signature spa treatments crafted to pamper your skin, calm your nervous system, and deliver a head-to-toe sense of renewal. A true luxury experience in the Chinese wellness tradition.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-clock"></i> 60 – 120 min</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+        <div class="service-card active" data-category="massage spa">
+          <div class="service-card-icon"><i class="fas fa-yin-yang"></i></div>
+          <div class="service-card-cn">全套放松</div>
+          <h3 class="service-card-name">Full Relaxation Package</h3>
+          <p class="service-card-desc">Our ultimate wellness package combining massage, sauna, and spa in one seamless, restorative experience. Designed for a complete mind-body reset.</p>
+          <div class="service-card-footer"><span class="service-card-tag"><i class="fas fa-star"></i> Best Value</span><a href="tel:+97450862828" class="service-book-btn">Book <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;" class="fade-up delay-3">
+        <p style="color:rgba(255,255,255,0.4);font-size:0.9rem;margin-bottom:1.5rem;font-family:var(--font-body);">For pricing, availability, and customised packages, call us or message on WhatsApp.</p>
+        <a href="https://wa.me/97450872828" target="_blank" class="btn-secondary" style="color:#25D366;border-color:rgba(37,211,102,0.3);"><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div>
+          <div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a onclick="navigateTo('home')">Home</a></li><li><a onclick="navigateTo('about')">About</a></li>
+          <li><a onclick="navigateTo('services')">Services</a></li><li><a onclick="navigateTo('reviews')">Reviews</a></li>
+          <li><a onclick="navigateTo('gallery')">Gallery</a></li><li><a onclick="navigateTo('contact')">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;"></i>+974 5086 2828</li>
+          <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;"></i>+974 5087 2828</li>
+        </ul></div>
+        <div class="footer-col"><h4>Hours</h4><ul>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Sat–Thu: 10AM–2AM</li>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Fri: 12:30PM–2AM</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- end page-services -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: REVIEWS
+═══════════════════════════════════════════ -->
+<div id="page-reviews" class="page">
+  <div class="page-title-bar">
+    <div style="position:relative;z-index:2;">
+      <div class="section-label" style="justify-content:center;margin-bottom:1rem;">
+        <div class="section-label-line"></div><span>Client Reviews</span><div class="section-label-line"></div>
+      </div>
+      <h1>What Our <em>Guests</em> Say</h1>
+    </div>
+  </div>
+  <section id="reviews-section" style="padding:8rem 2rem;background:var(--warm-dark);position:relative;overflow:hidden;">
+    <div class="reviews-bg"></div>
+    <div class="reviews-inner">
+      <div class="reviews-header fade-up">
+        <div>
+          <div class="section-label"><div class="section-label-line"></div><span>Client Reviews</span></div>
+          <h2 class="section-title light">What Our <em>Guests</em> Say</h2>
+        </div>
+        <div class="reviews-rating-badge">
+          <div class="reviews-rating-number">5.0</div>
+          <div class="reviews-rating-stars">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <div class="reviews-rating-label">Google Reviews</div>
+            <div class="reviews-rating-label" style="color:rgba(255,255,255,0.6);font-size:0.8rem;margin-top:2px;">Bojing Chinese Body Care</div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-carousel fade-up delay-2">
+        <div class="reviews-track-wrapper">
+          <div class="reviews-track" id="reviewsTrack">
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">Absolutely amazing experience! The therapists are very professional and skilled. The traditional Chinese massage was exactly what my body needed — I felt completely rejuvenated. Will definitely be coming back regularly.</p><div class="review-author"><div class="review-avatar">A</div><div class="review-author-info"><h4>Ahmed Al-Rashid</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">The cupping therapy session was incredible. I have been suffering from back pain for months and after just one session I felt a significant difference. The staff is very friendly and the environment is so relaxing.</p><div class="review-author"><div class="review-avatar">S</div><div class="review-author-info"><h4>Sara M.</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">Best massage place in Doha, hands down. Authentic Chinese techniques, very clean facility, and professional staff. The foot reflexology here is on another level. Highly recommend to anyone who needs stress relief.</p><div class="review-author"><div class="review-avatar">M</div><div class="review-author-info"><h4>Mohammed K.</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">I visited Bojing with my wife and we both had an amazing experience. The ladies salon is wonderful — private and beautifully done. The massages were deeply relaxing. This place is a hidden gem in Doha!</p><div class="review-author"><div class="review-avatar">F</div><div class="review-author-info"><h4>Faisal &amp; Family</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">Outstanding service from start to finish. The therapists really know what they're doing — true professionals trained in authentic Chinese healing methods. The sauna experience was a perfect bonus!</p><div class="review-author"><div class="review-avatar">R</div><div class="review-author-info"><h4>Rania H.</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">Went there for the first time after a recommendation and I cannot believe how good it was. The full body massage was deeply therapeutic — not just relaxing but actually healing. The atmosphere feels like you're in China itself.</p><div class="review-author"><div class="review-avatar">J</div><div class="review-author-info"><h4>James T.</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">I come here every week now. The therapists remember your preferences, the service is consistent. My chronic shoulder tension has improved dramatically since starting regular sessions at Bojing.</p><div class="review-author"><div class="review-avatar">L</div><div class="review-author-info"><h4>Layla Al-Mansoori</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+            <div class="review-card"><div class="review-quote">"</div><div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="review-text">Exceptional value and truly exceptional quality. In Doha there are many spas but none come close to the authentic Chinese experience you get here. The cupping + massage combo is my absolute favourite. Book in advance!</p><div class="review-author"><div class="review-avatar">K</div><div class="review-author-info"><h4>Khaled N.</h4><span>Google Review · Doha</span></div><i class="fab fa-google review-source"></i></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-controls fade-up delay-3">
+        <button class="review-nav-btn" id="reviewPrev" aria-label="Previous"><i class="fas fa-arrow-left"></i></button>
+        <div class="review-dots" id="reviewDots"></div>
+        <button class="review-nav-btn" id="reviewNext" aria-label="Next"><i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div style="text-align:center;margin-top:2rem;" class="fade-up delay-4">
+        <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="btn-secondary" style="color:rgba(255,255,255,0.6);border-color:rgba(255,255,255,0.15);">
+          <i class="fab fa-google"></i> Read All Reviews on Google
+        </a>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div><div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a onclick="navigateTo('home')">Home</a></li><li><a onclick="navigateTo('about')">About</a></li>
+          <li><a onclick="navigateTo('services')">Services</a></li><li><a onclick="navigateTo('reviews')">Reviews</a></li>
+          <li><a onclick="navigateTo('gallery')">Gallery</a></li><li><a onclick="navigateTo('contact')">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;"></i>+974 5086 2828</li>
+          <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;"></i>+974 5087 2828</li>
+        </ul></div>
+        <div class="footer-col"><h4>Hours</h4><ul>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Sat–Thu: 10AM–2AM</li>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Fri: 12:30PM–2AM</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- end page-reviews -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: GALLERY
+═══════════════════════════════════════════ -->
+<div id="page-gallery" class="page">
+  <div class="page-title-bar">
+    <div style="position:relative;z-index:2;">
+      <div class="section-label" style="justify-content:center;margin-bottom:1rem;">
+        <div class="section-label-line"></div><span>Our Space</span><div class="section-label-line"></div>
+      </div>
+      <h1>A Sanctuary of <em>Tranquillity</em></h1>
+    </div>
+  </div>
+  <section id="gallery-section" style="padding:8rem 2rem;background:var(--cream);overflow:hidden;">
+    <div class="gallery-inner">
+      <div class="gallery-header">
+        <p class="fade-up delay-2" style="color:var(--text-secondary);margin-top:0.75rem;font-family:var(--font-body);font-size:0.95rem;">Step inside Bojing Chinese Body Care — where every detail is designed for your comfort</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in delay-1">
+          <div class="gallery-img-wrap gi-bg-1" style="min-height:400px;">
+            <img src="https://scontent.cdninstagram.com/v/t51.2885-15/e35/p1080x1080/bojing_main.jpg" alt="Bojing – Treatment Rooms"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-spa"></i><span>Treatment Rooms</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Private Treatment Rooms</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-2">
+          <div class="gallery-img-wrap gi-bg-2" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_2" alt="Bojing – Massage"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-hands"></i><span>Massage Therapy</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Massage Therapy</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-3">
+          <div class="gallery-img-wrap gi-bg-3" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_3" alt="Bojing – Cupping"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-fire"></i><span>Cupping Therapy</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Cupping Therapy</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-4">
+          <div class="gallery-img-wrap gi-bg-4" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_4" alt="Bojing – Sauna"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-hot-tub-person"></i><span>Sauna Suite</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Sauna Suite</span></div>
+        </div>
+        <div class="gallery-item fade-in delay-5">
+          <div class="gallery-img-wrap gi-bg-5" style="min-height:200px;">
+            <img src="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=bojing_fb_5" alt="Bojing – Ladies Salon"
+              onerror="this.style.display='none';this.parentElement.querySelector('.gallery-fallback').style.display='flex';"
+              style="width:100%;height:100%;object-fit:cover;display:block;"/>
+            <div class="gallery-fallback" style="display:none;"><i class="fas fa-cut"></i><span>Ladies Salon</span></div>
+          </div>
+          <div class="gallery-item-overlay"><span class="gallery-item-label">Ladies Salon</span></div>
+        </div>
+      </div>
+      <div style="margin-top:2.5rem;padding:2rem;background:rgba(201,168,76,0.06);border:1px solid rgba(201,168,76,0.2);border-radius:4px;text-align:center;" class="fade-up delay-4">
+        <p style="font-family:var(--font-body);font-size:0.9rem;color:var(--text-secondary);margin-bottom:1.25rem;">
+          <i class="fas fa-info-circle" style="color:var(--gold);margin-right:0.5rem;"></i>See our latest photos and behind-the-scenes content on our social media pages
+        </p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank" class="btn-primary" style="font-size:0.75rem;"><i class="fab fa-instagram"></i> Follow on Instagram</a>
+          <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank" class="btn-secondary"><i class="fab fa-facebook-f"></i> Follow on Facebook</a>
+        </div>
+      </div>
+      <div style="margin-top:3rem;" class="fade-up delay-5">
+        <div style="text-align:center;margin-bottom:2rem;">
+          <div class="section-label" style="justify-content:center;">
+            <div class="section-label-line"></div><span>Latest from Instagram</span><div class="section-label-line"></div>
+          </div>
+        </div>
+        <div style="border-radius:8px;overflow:hidden;border:1px solid rgba(201,168,76,0.2);">
+          <iframe src="https://www.instagram.com/bojing_chinese_bodycare/embed" width="100%" height="500" frameborder="0" scrolling="no" allowtransparency="true" style="display:block;border:none;background:#fff;" title="Bojing Instagram"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div><div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a onclick="navigateTo('home')">Home</a></li><li><a onclick="navigateTo('about')">About</a></li>
+          <li><a onclick="navigateTo('services')">Services</a></li><li><a onclick="navigateTo('reviews')">Reviews</a></li>
+          <li><a onclick="navigateTo('gallery')">Gallery</a></li><li><a onclick="navigateTo('contact')">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;"></i>+974 5086 2828</li>
+          <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;"></i>+974 5087 2828</li>
+        </ul></div>
+        <div class="footer-col"><h4>Hours</h4><ul>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Sat–Thu: 10AM–2AM</li>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Fri: 12:30PM–2AM</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- end page-gallery -->
+
+
+<!-- ═══════════════════════════════════════════
+     PAGE: CONTACT
+═══════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="page-title-bar">
+    <div style="position:relative;z-index:2;">
+      <div class="section-label" style="justify-content:center;margin-bottom:1rem;">
+        <div class="section-label-line"></div><span>Find Us</span><div class="section-label-line"></div>
+      </div>
+      <h1>Visit <em>Bojing</em> Today</h1>
+    </div>
+  </div>
+  <section id="info-section" style="padding:8rem 2rem;background:var(--cream-dark);overflow:hidden;">
+    <div class="info-inner">
+      <div class="info-grid">
+        <div class="info-card fade-up delay-1">
+          <div class="info-card-icon"><i class="fas fa-clock"></i></div>
+          <h3>Opening Hours</h3>
+          <ul class="hours-list">
+            <li><span class="day">Monday – Thursday</span><span class="time">10:00 AM – 2:00 AM</span></li>
+            <li class="special"><span class="day">Friday</span><span class="time">12:30 PM – 2:00 AM</span></li>
+            <li><span class="day">Saturday – Sunday</span><span class="time">10:00 AM – 2:00 AM</span></li>
+          </ul>
+          <div style="margin-top:1rem;padding:0.75rem;background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.15);border-radius:4px;">
+            <p style="font-family:var(--font-body);font-size:0.78rem;color:var(--text-light);line-height:1.5;"><i class="fas fa-info-circle" style="color:var(--gold);margin-right:0.4rem;"></i>Open 7 days a week. Late night sessions available until 2:00 AM.</p>
+          </div>
+        </div>
+        <div class="info-card fade-up delay-2">
+          <div class="info-card-icon"><i class="fas fa-phone"></i></div>
+          <h3>Contact Us</h3>
+          <div class="contact-items">
+            <a href="tel:+97450862828" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-item-text"><span>Phone (Book Now)</span><span>+974 5086 2828</span></div>
+            </a>
+            <a href="https://wa.me/97450872828" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+              <div class="contact-item-text"><span>WhatsApp</span><span>+974 5087 2828</span></div>
+            </a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-item-text"><span>Address</span><span>Zone 56, Street 819, Haloul Street, Ground Floor, Doha</span></div>
+            </a>
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank" class="contact-item">
+              <div class="contact-item-icon"><i class="fab fa-instagram"></i></div>
+              <div class="contact-item-text"><span>Instagram</span><span>@bojing_chinese_bodycare</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="info-card fade-up delay-3">
+          <div class="info-card-icon"><i class="fas fa-share-nodes"></i></div>
+          <h3>Connect &amp; Book</h3>
+          <div class="social-grid">
+            <a href="tel:+97450862828" class="social-btn" style="background:rgba(139,26,26,0.08);border-color:rgba(139,26,26,0.2);color:var(--crimson);"><i class="fas fa-phone"></i><span>Call to Book Now</span></a>
+            <a href="https://wa.me/97450872828" target="_blank" class="social-btn whatsapp"><i class="fab fa-whatsapp"></i><span>Chat on WhatsApp</span></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank" class="social-btn facebook"><i class="fab fa-facebook-f"></i><span>Follow on Facebook</span></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="social-btn gmaps"><i class="fab fa-google"></i><span>View on Google Maps</span></a>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:3rem;border-radius:4px;overflow:hidden;border:1px solid rgba(201,168,76,0.15);box-shadow:var(--shadow-soft);" class="fade-up delay-3">
+        <div style="background:linear-gradient(135deg,var(--warm-dark),var(--ink-soft));padding:3rem 2rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.5rem;">
+          <div style="width:64px;height:64px;background:linear-gradient(135deg,var(--crimson),var(--crimson-deep));border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(139,26,26,0.4);">
+            <i class="fas fa-map-marker-alt" style="font-size:1.4rem;color:var(--gold-light);"></i>
+          </div>
+          <div>
+            <div style="font-family:var(--font-serif);font-size:1.3rem;color:white;margin-bottom:0.5rem;">Zone 56, Street 819, Haloul Street</div>
+            <div style="font-family:var(--font-body);font-size:0.85rem;color:rgba(255,255,255,0.5);letter-spacing:0.05em;">Ground Floor, Doha, Qatar</div>
+          </div>
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;">
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank" class="btn-primary" style="background:linear-gradient(135deg,var(--gold),#b8922c);color:var(--ink);border-color:transparent;font-weight:700;"><i class="fas fa-directions"></i> Get Directions</a>
+            <a href="tel:+97450862828" class="btn-primary"><i class="fas fa-phone"></i> Call Us Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section style="padding:5rem 2rem;background:var(--crimson-deep);position:relative;overflow:hidden;text-align:center;">
+    <div class="cta-bg"></div><div class="cta-grid"></div>
+    <div class="cta-inner">
+      <div class="cta-cn fade-up">博景养生 · 心灵归宿</div>
+      <h2 class="cta-title fade-up delay-1">Ready to <em>Book?</em></h2>
+      <p class="cta-subtitle fade-up delay-2">Call us directly to book your session — we're open until 2AM every day.</p>
+      <div class="cta-buttons fade-up delay-3">
+        <a href="tel:+97450862828" class="btn-gold"><i class="fas fa-phone"></i> +974 5086 2828</a>
+        <a href="https://wa.me/97450872828" target="_blank" class="btn-outline-white"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-cn">博景养生</div><div class="footer-logo-en">Bojing Chinese Body Care</div>
+          <p class="footer-tagline">An authentic Chinese wellness sanctuary in the heart of Doha, Qatar.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/bojing_chinese_bodycare?igsh=aXRsZzl5MWs3MHpr" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/1B4i16ei9M/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/97450872828" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://maps.app.goo.gl/EQkJaCjENyoz1onc8?g_st=iw" target="_blank"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Navigate</h4><ul>
+          <li><a onclick="navigateTo('home')">Home</a></li><li><a onclick="navigateTo('about')">About</a></li>
+          <li><a onclick="navigateTo('services')">Services</a></li><li><a onclick="navigateTo('reviews')">Reviews</a></li>
+          <li><a onclick="navigateTo('gallery')">Gallery</a></li><li><a onclick="navigateTo('contact')">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul>
+          <li><i class="fas fa-phone" style="color:var(--crimson);margin-right:0.5rem;"></i>+974 5086 2828</li>
+          <li><i class="fab fa-whatsapp" style="color:#25D366;margin-right:0.5rem;"></i>+974 5087 2828</li>
+        </ul></div>
+        <div class="footer-col"><h4>Hours</h4><ul>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Sat–Thu: 10AM–2AM</li>
+          <li><i class="fas fa-clock" style="color:var(--gold);margin-right:0.5rem;"></i>Fri: 12:30PM–2AM</li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 <span>Bojing Chinese Body Care</span>. All rights reserved.</p>
+        <div class="footer-cn-stamp">博景 · 养生 · 健康</div>
+      </div>
+    </div>
+  </footer>
+</div><!-- end page-contact -->
+
+
+<!-- ═══════════════════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════════════════ -->
+<script>
+  // ── PAGE NAVIGATION ──────────────────────────
+  const pages = ['home','about','services','reviews','gallery','contact'];
+  let currentPage = 'home';
+
+  function navigateTo(pageName) {
+    if (!pages.includes(pageName)) return;
+    pages.forEach(p => {
+      const el = document.getElementById('page-' + p);
+      if (el) el.classList.remove('active');
+    });
+    const target = document.getElementById('page-' + pageName);
+    if (target) target.classList.add('active');
+    currentPage = pageName;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    updateNavActive(pageName);
+
+    const navbar = document.getElementById('navbar');
+    if (pageName !== 'home') {
+      navbar.classList.add('nav-dark');
+    } else {
+      navbar.classList.remove('nav-dark');
+      if (window.scrollY <= 60) navbar.classList.remove('scrolled');
+    }
+
+    setTimeout(() => {
+      runAnimations();
+      if (pageName === 'reviews') initCarousel('reviewsTrack','reviewDots','reviewPrev','reviewNext');
+      if (pageName === 'home')    {
+        initCarousel('reviewsTrackHome','reviewDotsHome','reviewPrevHome','reviewNextHome');
+        initCounters();
+      }
+    }, 50);
+  }
+
+  function updateNavActive(pageName) {
+    pages.forEach(p => {
+      const el = document.getElementById('nav-' + p);
+      if (el) el.classList.remove('active-nav');
+    });
+    const active = document.getElementById('nav-' + pageName);
+    if (active) active.classList.add('active-nav');
+  }
+
+  // ── NAV SCROLL ───────────────────────────────
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+      if (currentPage !== 'home') navbar.classList.add('nav-dark');
+    }
+  });
+
+  // ── MOBILE NAV ───────────────────────────────
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav  = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open');
+    mobileNav.style.display = mobileNav.classList.contains('open') ? 'flex' : 'none';
+    if (!mobileNav.classList.contains('open')) {
+      setTimeout(() => { if (!mobileNav.classList.contains('open')) mobileNav.style.display = 'none'; }, 400);
+    }
+  });
+  function closeMobileNav() {
+    hamburger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    setTimeout(() => { mobileNav.style.display = 'none'; }, 400);
+  }
+  document.addEventListener('click', e => {
+    if (!navbar.contains(e.target) && !mobileNav.contains(e.target)) closeMobileNav();
+  });
+  mobileNav.style.display = 'none';
+
+  // ── SCROLL ANIMATIONS ────────────────────────
+  function runAnimations() {
+    const els = document.querySelectorAll('.page.active .fade-up, .page.active .fade-left, .page.active .fade-right, .page.active .fade-in');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); obs.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    els.forEach(el => { el.classList.remove('visible'); obs.observe(el); });
+  }
+  runAnimations();
+
+  // ── SERVICES FILTER (inner page) ─────────────
+  function filterServices(category, event) {
+    document.querySelectorAll('#page-services .service-tab').forEach(t => t.classList.remove('active'));
+    if (event && event.target) event.target.classList.add('active');
+    document.querySelectorAll('#servicesGrid .service-card').forEach(card => {
+      const cats = card.getAttribute('data-category') || '';
+      if (category === 'all' || cats.includes(category)) {
+        card.classList.add('active');
+        card.style.animation = 'none';
+        requestAnimationFrame(() => { card.style.animation = 'fadeInCard 0.4s ease'; });
+      } else { card.classList.remove('active'); }
+    });
+  }
+
+  // ── SERVICES FILTER (home page) ──────────────
+  function filterServicesHome(category, event) {
+    document.querySelectorAll('#services-home .service-tab').forEach(t => t.classList.remove('active'));
+    if (event && event.target) event.target.classList.add('active');
+    document.querySelectorAll('#servicesGridHome .service-card').forEach(card => {
+      const cats = card.getAttribute('data-category') || '';
+      if (category === 'all' || cats.includes(category)) {
+        card.classList.add('active');
+        card.style.animation = 'none';
+        requestAnimationFrame(() => { card.style.animation = 'fadeInCard 0.4s ease'; });
+      } else { card.classList.remove('active'); }
+    });
+  }
+
+  // ── CAROUSEL (reusable by ID) ─────────────────
+  const carouselTimers = {};
+
+  function initCarousel(trackId, dotsId, prevId, nextId) {
+    const track = document.getElementById(trackId);
+    const dotsContainer = document.getElementById(dotsId);
+    const prevBtn = document.getElementById(prevId);
+    const nextBtn = document.getElementById(nextId);
+    if (!track || !dotsContainer || !prevBtn || !nextBtn) return;
+
+    if (carouselTimers[trackId]) clearInterval(carouselTimers[trackId]);
+
+    const cards = track.querySelectorAll('.review-card');
+    let currentIndex = 0;
+
+    function getVisibleCount() {
+      if (window.innerWidth <= 768) return 1;
+      if (window.innerWidth <= 1024) return 2;
+      return 3;
+    }
+    let visibleCount = getVisibleCount();
+
+    function createDots() {
+      dotsContainer.innerHTML = '';
+      const total = Math.max(1, cards.length - visibleCount + 1);
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'review-dot' + (i === 0 ? ' active' : '');
+        dot.addEventListener('click', () => goTo(i));
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function getCardWidth() { return cards.length ? cards[0].offsetWidth + 24 : 0; }
+
+    function updateDots() {
+      dotsContainer.querySelectorAll('.review-dot').forEach((d, i) => d.classList.toggle('active', i === currentIndex));
+    }
+
+    function goTo(index) {
+      const total = Math.max(1, cards.length - visibleCount + 1);
+      currentIndex = Math.max(0, Math.min(index, total - 1));
+      track.style.transform = 'translateX(-' + (currentIndex * getCardWidth()) + 'px)';
+      updateDots();
+      resetAuto();
+    }
+
+    function next() { goTo(currentIndex >= Math.max(0, cards.length - visibleCount) ? 0 : currentIndex + 1); }
+    function prev() { goTo(currentIndex <= 0 ? Math.max(0, cards.length - visibleCount) : currentIndex - 1); }
+
+    function startAuto() { carouselTimers[trackId] = setInterval(next, 4500); }
+    function resetAuto() { clearInterval(carouselTimers[trackId]); startAuto(); }
+
+    // Clone buttons to remove any old listeners
+    const newPrev = prevBtn.cloneNode(true);
+    const newNext = nextBtn.cloneNode(true);
+    prevBtn.parentNode.replaceChild(newPrev, prevBtn);
+    nextBtn.parentNode.replaceChild(newNext, nextBtn);
+    newPrev.addEventListener('click', prev);
+    newNext.addEventListener('click', next);
+
+    let touchStartX = 0;
+    track.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+    track.addEventListener('touchend',   e => {
+      const diff = touchStartX - e.changedTouches[0].screenX;
+      if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); }
+    }, { passive: true });
+
+    createDots();
+    startAuto();
+
+    window.addEventListener('resize', () => {
+      const nv = getVisibleCount();
+      if (nv !== visibleCount) { visibleCount = nv; currentIndex = 0; createDots(); goTo(0); }
+    });
+  }
+
+  // ── COUNTERS ─────────────────────────────────
+  function initCounters() {
+    document.querySelectorAll('.page.active .experience-number').forEach(counter => {
+      const text = counter.textContent;
+      const num  = parseFloat(text.replace(/[^0-9.]/g, ''));
+      const suf  = text.replace(/[0-9.]/g, '');
+      if (isNaN(num)) return;
+      const start = performance.now();
+      const dur   = 1500;
+      function update(now) {
+        const p = Math.min((now - start) / dur, 1);
+        const e = 1 - Math.pow(1 - p, 3);
+        const v = Math.round(e * num * 10) / 10;
+        counter.textContent = (Number.isInteger(num) ? Math.round(v) : v.toFixed(1)) + suf;
+        if (p < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    });
+  }
+
+  // Counter observer for home experience section
+  const expSection = document.getElementById('experience-section');
+  if (expSection) {
+    new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { initCounters(); } });
+    }, { threshold: 0.5 }).observe(expSection);
+  }
+
+  // ── HERO PARALLAX ─────────────────────────────
+  window.addEventListener('scroll', () => {
+    if (currentPage !== 'home') return;
+    const sy = window.scrollY;
+    const bg = document.querySelector('#hero-section .hero-bg');
+    const hc = document.querySelector('#hero-section .hero-content');
+    if (bg && sy < window.innerHeight) {
+      bg.style.transform = 'translateY(' + (sy * 0.4) + 'px)';
+      if (hc) {
+        hc.style.transform = 'translateY(' + (sy * 0.2) + 'px)';
+        hc.style.opacity   = 1 - (sy / (window.innerHeight * 0.8));
+      }
+    }
+  }, { passive: true });
+
+  // ── INIT ──────────────────────────────────────
+  updateNavActive('home');
+  // Boot home carousels on first load
+  setTimeout(() => {
+    initCarousel('reviewsTrackHome','reviewDotsHome','reviewPrevHome','reviewNextHome');
+    initCounters();
+  }, 200);
+</script>
+</body>
+</html>
